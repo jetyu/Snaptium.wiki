@@ -39,10 +39,56 @@ NoteWizard uses Markdown as its primary editing format.
 Example:
 
 ```markdown
-# 我的第一条笔记
+### Markdown 语法支持
 
-这是 **加粗文本**  
-这是 *斜体文本*
+NoteWizard 支持完整的 Markdown 语法和扩展语法：
 
-- 列表项 1
-- 列表项 2
+#### 基础语法
+
+```markdown
+# 一级标题
+## 二级标题
+### 三级标题
+
+**粗体文本**
+*斜体文本*
+~~删除线~~
+
+- 无序列表项 1
+- 无序列表项 2
+
+1. 有序列表项 1
+2. 有序列表项 2
+
+[链接文本](https://example.com)
+![图片描述](图片URL)
+
+> 引用文本
+
+`行内代码`
+
+​```javascript
+// 代码块
+function hello() {
+  console.log("Hello, NoteWizard!");
+}
+​```
+```
+
+#### 表格
+
+```markdown
+| 列1 | 列2 | 列3 |
+|-----|-----|-----|
+| 数据1 | 数据2 | 数据3 |
+| 数据4 | 数据5 | 数据6 |
+```
+
+#### 任务列表
+
+```markdown
+- [x] 已完成的任务
+- [ ] 未完成的任务
+- [ ] 另一个任务
+```
+
