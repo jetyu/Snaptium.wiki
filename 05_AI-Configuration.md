@@ -22,17 +22,21 @@ AI features are **disabled by default** and are only activated through explicit 
 
 NoteWizard 支持多种主流 AI 服务商，包括但不限于：  
 
-- OpenAI  
+- OpenAI 
+- Grok
+- Gemini
 - DeepSeek  
 - 阿里通义（Qwen）  
-- 兼容 OpenAI API 协议的第三方服务  
+- 兼容 OpenAI API 协议的第三方服务（例如：OpenRouter、PoloAI、阿里百炼、硅基流动等）
 
 NoteWizard supports multiple AI providers, including but not limited to:  
 
-- OpenAI  
-- DeepSeek  
+- OpenAI 
+- Grok
+- Gemini
+- DeepSeek 
 - Alibaba Qwen  
-- Third-party services compatible with the OpenAI API specification  
+- Third-party services compatible with the OpenAI API specification（Example：OpenRouter、PoloAI、Alibaba Bailian、SiliconFlow and etc.）
 
 ---
 
