@@ -47,7 +47,7 @@ Learn how to use NoteWizard effectively:
 在使用过程中遇到问题？请查看：  
 Having issues or questions?
 
-- [Frequently AskedQuestions | 常见问题](06_Frequently Asked Questions)
+- [Frequently AskedQuestions | 常见问题](06_Frequently-Asked-Questions)
 
 ---
 
