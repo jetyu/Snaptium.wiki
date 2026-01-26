@@ -1,4 +1,4 @@
-# Installation
+# Installation | 安装
 
 本页面介绍如何在不同操作系统上安装并运行 NoteWizard。  
 This page describes how to install and run NoteWizard on different operating systems.
