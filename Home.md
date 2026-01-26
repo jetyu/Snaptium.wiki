@@ -43,7 +43,7 @@ Learn how to use NoteWizard effectively:
 在使用过程中遇到问题？请查看：  
 Having issues or questions?
 
-- [FAQ](FAQ)
+- [Frequently AskedQuestions | 常见问题](05_Frequently-Asked-Questions)
 
 ---
 
