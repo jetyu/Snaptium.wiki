@@ -1,1 +1,0 @@
-[FAQ](https://github.com/jetyu/NoteWizard/wiki/FAQ)
