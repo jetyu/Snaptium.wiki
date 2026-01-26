@@ -13,11 +13,11 @@ NoteWizard is a desktop note-taking application focused on efficiency, security,
 如果你是第一次使用 NoteWizard，建议从以下内容开始：  
 If you are new to NoteWizard, start here:
 
-- [Installation | 安装](Installation)  
+- [Installation | 安装](01_Installation)  
   安装与运行说明  
   How to install and run NoteWizard
 
-- [Quick Start | 快速上手](Quick-Start)  
+- [Quick Start | 快速上手](02_Quick-Start)  
   快速上手指南  
   Get productive in minutes
 
@@ -28,11 +28,11 @@ If you are new to NoteWizard, start here:
 了解 NoteWizard 的核心功能与使用方式：  
 Learn how to use NoteWizard effectively:
 
-- [User Guide | 用户指南](User-Guide)  
+- [User Guide | 用户指南](03_User-Guide)  
   用户使用总览  
   Overview of user features
 
-- [Import & Export | 导入与导出](Import-and-Export)  
+- [Import & Export | 导入与导出](04_Import-and-Export)  
   数据导入与导出  
   Importing and exporting notes
 
