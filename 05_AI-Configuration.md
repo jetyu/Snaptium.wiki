@@ -82,20 +82,20 @@ Optional advanced settings include:
 ## How AI Works | AI 如何工作
 
 - AI 功能 **不会自动扫描或上传你的笔记**  
-- 仅在你 **主动触发 AI 操作** 时，选中的文本才会被发送给 AI 服务  
-- 若未选中文本，仅发送当前操作所需的最小上下文内容  
+- 仅在你 **主动触发 AI 操作** 时，输入的文本才会被发送给 AI 服务  
+- 若未输入文本，仅发送当前操作所需的最小上下文内容  
 
 AI behavior summary:  
 
 - Notes are **never scanned automatically**  
-- Only **user-triggered and selected text** is sent to the AI service  
-- When no text is selected, only minimal contextual content is transmitted  
+- Only **user-triggered and input text** is sent to the AI service  
+- When no text is input, only minimal contextual content is transmitted  
 
 ---
 
 ## Privacy & Security | 隐私与安全
 
-- NoteWizard 不会将你的笔记或 AI 生成内容上传至自身服务器  
+- NoteWizard 不会将你的笔记或AI生成内容上传至自身服务器  
 - API Key 仅保存在本地设备  
 - 所有 AI 请求均直接从你的设备发送至所选服务商  
 
