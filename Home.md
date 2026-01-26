@@ -32,18 +32,6 @@ Learn how to use NoteWizard effectively:
   用户使用总览  
   Overview of user features
 
-- [Notes Management | 笔记管理](Notes-Management)  
-  笔记创建与管理  
-  Creating and organizing notes
-
-- [Search | 搜索](Search)  
-  搜索功能说明  
-  Searching your notes
-
-- [Backup & Restore | 备份与恢复](Backup-and-Restore)  
-  备份与恢复说明  
-  Backup and restore data
-
 - [Import & Export | 导入与导出](Import-and-Export)  
   数据导入与导出  
   Importing and exporting notes
