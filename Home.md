@@ -51,6 +51,17 @@ Having issues or questions?
 
 ---
 
+## Privacy Policy | 隐私政策
+
+本隐私政策说明了当您使用我们的应用程序时，我们如何收集、使用、披露和保护您的信息。
+请仔细阅读本隐私政策。如果您不同意我们的政策和做法，请不要使用我们的应用程序。
+This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our application.
+Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not use the application.
+
+- [Privacy Policy | 隐私政策](07_Privacy-Policy)
+
+---
+
 ## Developer Documentation | 开发者文档
 
 如果你希望构建、调试或参与开发 NoteWizard：  
