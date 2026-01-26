@@ -62,6 +62,16 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 
 ---
 
+## Terms of Service | 用户协议
+
+当您下载、安装、访问或使用本应用时，即表示您已阅读、理解并同意受本《用户协议》的约束。
+如果您不同意本协议的任何条款，请立即停止使用本应用。
+By downloading, installing, accessing, or using the Application, you agree that you have read, understood, and accepted these Terms of Service.
+If you do not agree to these terms, please do not use the Application.
+
+- [Terms of Service | 用户协议](08_Terms-of-Service)
+
+---
 ## Developer Documentation | 开发者文档
 
 如果你希望构建、调试或参与开发 NoteWizard：  
