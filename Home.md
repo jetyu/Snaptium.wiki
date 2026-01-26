@@ -36,6 +36,10 @@ Learn how to use NoteWizard effectively:
   数据导入与导出  
   Importing and exporting notes
 
+- [AI Configuration | AI 配置](05_AI-Configuration)  
+  AI 服务配置与使用说明  
+  Configure and use AI services
+
 ---
 
 ## FAQ | 常见问题
