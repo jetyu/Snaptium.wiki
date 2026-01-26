@@ -1,4 +1,4 @@
-# NoteWizard Official Wiki | NoteWizard 官方 Wiki
+# NoteWizard Wiki
 
 欢迎来到 **NoteWizard** 官方 Wiki。  
 Welcome to the official **NoteWizard** Wiki.
