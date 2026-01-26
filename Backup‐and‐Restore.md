@@ -1,6 +1,6 @@
-# Backup & Restore | 备份与恢复
+# Backup, Restore & Import Export | 备份、恢复与导入导出
 
-NoteWizard 支持完整的笔记迁移、备份与导入导出功能，确保您的数据始终可控、可迁移、可长期保存。  
+NoteWizard 支持完整的笔记迁移、备份、导入与导出功能，确保您的数据始终可控、可迁移、可长期保存。  
 NoteWizard provides complete backup, restore, import, and export capabilities to keep your data fully under your control.
 
 ---
@@ -8,10 +8,10 @@ NoteWizard provides complete backup, restore, import, and export capabilities to
 ## Overview | 总览
 
 NoteWizard 采用 **本地优先（Local-first）** 的数据策略，所有笔记默认仅存储在本地设备上。  
-因此，备份与导出是保障数据安全和可迁移性的关键功能。
+因此，备份、导入与导出是保障数据安全和可迁移性的核心功能。
 
 NoteWizard follows a **local-first** data strategy, where all notes are stored locally by default.  
-Backup and export features are essential for data safety and long-term accessibility.
+Backup, import, and export features are essential for data safety and long-term accessibility.
 
 ---
 
@@ -69,7 +69,7 @@ Importing a `.nwp` file restores the full dataset, including structure and metad
 
 ## Export Notes | 导出笔记
 
-### Export Options | 导出选项
+### Export Steps | 导出步骤
 
 1. 选择 **文件 → 导出**（或 `Ctrl + E`）  
 2. 选择导出格式  
@@ -84,7 +84,7 @@ Importing a `.nwp` file restores the full dataset, including structure and metad
 ### Export Formats | 导出格式说明
 
 - **Markdown (.md)**  
-  标准 Markdown 格式，适合在其他编辑器中继续使用或进行版本控制。  
+  标准 Markdown 格式，方便在其他编辑器中使用或进行版本控制。  
 
   Standard Markdown format for use in other editors or version control systems.
 
@@ -95,43 +95,64 @@ Importing a `.nwp` file restores the full dataset, including structure and metad
 
 ---
 
-## Restore Data | 数据恢复
+## Encryption & Export | 加密与导出说明
 
-- 从 `.nwp` 文件恢复可重建完整笔记体系  
-- Markdown 文件可作为单篇或部分内容恢复  
+- 当笔记启用本地加密后，导出加密数据 **必须提供正确的恢复密钥（Recovery Key）**  
+- 未授权或缺少密钥的情况下，无法导出或读取加密内容  
 
-Restoring from a `.nwp` file reconstructs the full note system.  
-Markdown files are suitable for partial or selective restoration.
+When local encryption is enabled:
 
----
-
-## Encryption Considerations | 加密注意事项
-
-如果笔记启用了本地加密：
-
-- 恢复或导入加密数据时需要正确的密码或恢复密钥  
-- 未授权环境无法读取加密内容  
-
-If local encryption is enabled:
-
-- A valid password or recovery key is required to restore encrypted data  
-- Encrypted content cannot be accessed without proper credentials
+- Exporting encrypted notes **requires the correct Recovery Key**  
+- Encrypted content cannot be exported or accessed without proper credentials
 
 ---
 
-## Best Practices | 最佳实践
+## Emergency Decryption | 紧急解密说明
 
-- 定期导出 `.nwp` 文件作为完整备份  
-- 重要数据建议同时保留 Markdown 导出副本  
-- 将备份存放在不同设备或离线介质中  
+在以下情况下，可能会出现加密笔记无法解密或导出的问题：
 
-- Regularly export `.nwp` files for full backups  
-- Keep Markdown exports for long-term readability  
-- Store backups on separate devices or offline media
+- 重装操作系统  
+- 误删除本地应用数据目录  
+- 系统缓存或配置被清理  
+
+In certain situations, encrypted notes may become inaccessible, such as:
+
+- Operating system reinstallation  
+- Accidental deletion of local application data  
+- System cache or configuration cleanup
 
 ---
 
-## Next | 下一步
+### Temporary Emergency Recovery | 临时紧急解密方法
 
-- [Security | 安全](Security)  
-- [User Guide | 用户指南](User-Guide)
+在 **已保存恢复密钥（Recovery Key）** 的前提下，可通过以下方式进行紧急恢复。
+
+This method requires that you have **previously saved your Recovery Key**.
+
+#### Recovery Steps | 恢复步骤
+
+1. 打开文件：  
+   `C:\Users\<用户名>\Documents\NoteWizard\meta.json`
+
+2. 使用文本编辑器编辑该文件，新增字段：  
+   `"tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"`
+
+3. 保存文件并重启 NoteWizard  
+
+应用将使用该 **临时恢复密钥** 尝试完成解密。
+
+After restarting, NoteWizard will attempt to decrypt data using the temporary recovery key.
+
+---
+
+#### meta.json Example | 示例
+
+```json
+{
+  "workspaceId": "15bd8fc0-f360-4d8a-8ee4-f70ce645c2c3",
+  "version": 1,
+  "createdAt": 1768483861965,
+  "lastOpenedAt": 1768483861965,
+  "tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX",
+  "encrypted": true
+}
