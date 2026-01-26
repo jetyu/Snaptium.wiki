@@ -50,9 +50,9 @@ Open the AI settings via:
 
 ---
 
-### 2. Select Provider | 选择服务商
+### 2. Configure AI Provider | 配置AI服务商
 
-- 在 **AI 服务商（Provider）** 下拉框中选择你要使用的服务  
+- 在 **AI 服务商（Provider）** 配置你要使用的AI服务  
 - 若使用私有部署或第三方服务，请选择兼容 OpenAI API 的选项  
 
 Select your preferred AI provider from the dropdown list.  
@@ -61,16 +61,16 @@ For private deployments or third-party services, choose an OpenAI-compatible opt
 
 ---
 
-### 3. Configure API Key | 配置 API Key
+### 3. Configure API Key and API Endpoint | 配置 API Key 和 API Endpoint
 
 - 输入你的 **API Key**  
-- 如有需要，可填写 **API Endpoint**（适用于私有部署或第三方接口）  
+- 输入你的 **API Endpoint**（适用于私有部署或第三方接口）  
 - API Key 会以 **加密形式存储在本地**  
 - NoteWizard 不会上传、同步或共享你的密钥  
 
 Enter your **API Key**.  
 
-Optionally, specify an **API Endpoint** for private or third-party services.  
+Enter your **API Endpoint **.  , specify an **API Endpoint** for private or third-party services.  
 
 API keys are stored **encrypted locally** and are never uploaded, synced, or shared by NoteWizard.
 
