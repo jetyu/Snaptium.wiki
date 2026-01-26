@@ -138,11 +138,3 @@ NoteWizard encourages building sustainable note-taking habits rather than relyin
 Features are designed to be minimal yet powerful, avoiding unnecessary complexity.
 
 ---
-
-## Next | 下一步
-
-如果你是第一次使用 NoteWizard，建议从以下页面开始：  
-If you are new to NoteWizard, start with:
-
-- [Quick Start | 快速上手](Quick-Start)
-- [Installation | 安装](Installation)
