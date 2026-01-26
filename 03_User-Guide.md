@@ -70,7 +70,7 @@ All data is stored locally by default, giving users full control over their note
   Reliable local backup and restore capabilities.
 
 - **可选的 AI 写作辅助功能**  
-  在需要时提供写作与整理辅助，不影响本地优先的数据策略。  
+  在需要时提供写作辅助。  
 
   **Optional AI Assistance**  
   Optional AI-assisted writing without compromising local-first principles.
