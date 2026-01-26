@@ -14,10 +14,10 @@ NoteWizard is a desktop note-taking application focused on efficiency, security,
 
 If you are new to NoteWizard, start here:
 
-- [Installation](Installation | 安装与运行说明)  
+- [Installation | 安装](Installation|安装)  
   安装与运行说明 | How to install and run NoteWizard
 
-- [Quick Start](Quick-Start)  
+- [Quick Start | 快速上手](Quick-Start|快速上手)  
   快速上手指南 | Get productive in minutes
 
 ---
