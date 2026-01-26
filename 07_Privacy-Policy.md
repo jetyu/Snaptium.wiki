@@ -1,11 +1,11 @@
 # Privacy Policy | 隐私政策
 
 **NoteWizard Team**  
-Version: 1.1  
-Last Updated: January 24, 2026  
+Version: 1.2  
+Last Updated: January 26, 2026  
 
-版本：1.1  
-最后更新：2026 年 1 月 24 日
+版本：1.2  
+最后更新：2026 年 1 月 26 日
 
 ---
 
