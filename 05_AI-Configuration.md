@@ -54,9 +54,9 @@ Open the AI settings via:
 
 ---
 
-### 2. Configure AI Model, API Key and API Endpoint | 配置AI Model, API Key 和 API Endpoint
+### 2. Configure AI Service | 配置AI服务
 
-- 在配置你要使用**AI Model,  API Key 和 API Endpoint** 
+- 配置你要使用的**AI Model,  API Key 和 API Endpoint** 
 - API Key 会以 **加密形式存储在本地**  
 - NoteWizard 不会上传、同步或共享你的密钥  
 
@@ -76,6 +76,16 @@ Optional advanced settings include:
 
 - **Custom System Prompt**  
   Used to control AI behavior, tone, and output style  
+
+---
+
+### 4. Test Connection | 网络连通性测试
+
+- **测试连接状态**  
+ 你可以通过【测试连接】按钮用于测试是否配置AI服务成功！
+
+- **Test Connection Status**  
+ Used the 【Test Connection】 button to test whether the AI ​​service is configured successfully！
 
 ---
 
