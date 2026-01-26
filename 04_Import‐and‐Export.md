@@ -1,4 +1,4 @@
-# Import & Export | 备份、恢复与导入导出
+# Import & Export | 导入导出
 
 NoteWizard 支持完整的笔记迁移、备份、导入与导出功能，确保您的数据始终可控、可迁移、可长期保存。  
 NoteWizard provides complete backup, restore, import, and export capabilities to keep your data fully under your control.
