@@ -83,13 +83,3 @@ If macOS blocks the application from running:
   All notes are stored locally by default and are not uploaded to the cloud.
 
 ---
-
-## Next Steps | 下一步
-
-- [Quick Start | 快速上手](Quick-Start)  
-  快速上手指南  
-  Get started quickly
-
-- [User Guide | 用户指南](User-Guide)  
-  用户使用手册  
-  Learn how to use NoteWizard
