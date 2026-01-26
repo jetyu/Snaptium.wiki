@@ -77,17 +77,19 @@ If macOS blocks the application from running:
 ## First Launch | 首次启动
 
 - 首次启动时，NoteWizard 会自动创建本地数据目录  
-- On first launch, NoteWizard will create a local data directory
+  On first launch, NoteWizard will create a local data directory.
 
 - 所有笔记默认仅存储在本地，不会上传到云端  
-- All notes are stored locally by default and are not uploaded to the cloud
+  All notes are stored locally by default and are not uploaded to the cloud.
 
 ---
 
 ## Next Steps | 下一步
 
-- [Quick Start](Quick-Start)  
-  快速上手指南 | Get started quickly
+- [Quick Start | 快速上手](Quick-Start)  
+  快速上手指南  
+  Get started quickly
 
-- [User Guide](User-Guide)  
-  用户使用手册 | Learn how to use NoteWizard
+- [User Guide | 用户指南](User-Guide)  
+  用户使用手册  
+  Learn how to use NoteWizard
