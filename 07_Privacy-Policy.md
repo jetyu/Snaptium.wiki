@@ -53,7 +53,7 @@ We store certain application preferences locally on your device to provide a per
 
 ---
 
-#### AI Configuration (Optional) | AI 配置信息（可选）
+#### AI Configuration | AI 配置
 - 如果您启用 AI 写作助手，相关 API Key 及配置参数将仅以加密形式存储在您的本地设备中  
 
 ---
@@ -114,19 +114,17 @@ We have no access to your notes unless you explicitly share them.
 ### 4.2 Security Measures | 安全措施
 - 支持 **AES-256-GCM 本地加密**（可选）  
 - 所有加密与解密操作均在本地完成  
-- 网络通信使用 HTTPS 等安全协议  
-- 定期发布安全更新  
-- 未经您明确同意，不会向第三方传输个人数据  
+- 定期发布安全更新
 
 ---
 
-We implement appropriate technical and organizational measures, including optional AES-256-GCM local encryption, secure communication protocols, and regular security updates.
+We implement appropriate technical and organizational measures, including optional AES-256-GCM local encryption, and regular security updates.
 
 ---
 
 ## 5. Third-Party Services | 第三方服务
 
-### AI Writing Assistant (Optional) | AI 写作助手（可选）
+### AI Writing Assistant | AI 写作助手
 - 启用后，相关笔记内容将直接从您的设备发送至您配置的 LLM 服务商  
 - 我们不转发、不存储相关数据  
 - 数据处理受第三方服务商隐私政策约束  
@@ -192,11 +190,10 @@ Users in the EU or California may have additional rights under GDPR or CCPA.
 ## 8. Children’s Privacy | 儿童隐私
 
 NoteWizard 不适用于 13 岁以下儿童。  
-我们不会有意收集 13 岁以下儿童的个人信息。
 
 ---
 
-NoteWizard is not intended for children under 13. We do not knowingly collect personal information from children under 13.
+NoteWizard is not intended for children under 13.
 
 ---
 
