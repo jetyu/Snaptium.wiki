@@ -1,4 +1,4 @@
-# Quick Start
+# Quick Start | 快速上手
 
 本页面将帮助你在几分钟内快速上手 NoteWizard，完成首次笔记创建与基本操作。  
 This page helps you get started with NoteWizard in minutes by creating and managing your first notes.
