@@ -9,9 +9,9 @@ Last Updated: January 27, 2026
 
 ---
 
-## **1. Acceptance of Terms | 协议的接受**
+## **1. Acceptance of Terms | 接受协议**
 
-当您下载、安装、访问或使用本应用，即表示您已阅读、理解并同意受本《用户协议》的全部条款约束。如果您不同意本协议的任何内容，请勿使用本应用。  
+当您下载、安装、访问或使用本应用，即表示您已经阅读、理解并同意受本《用户协议》的全部条款约束。如果您不同意本协议的任何内容，请勿使用本应用。  
 
 By downloading, installing, accessing, or using the Application, you confirm that you have read, understood, and agreed to be bound by these Terms of Service. If you do not agree to any part of these Terms, do not use the Application.
 
@@ -95,7 +95,7 @@ We may suspend or terminate your access at any time for any reason, including vi
 
 The Application is provided “AS IS” without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or error-free or uninterrupted operation.
 
-在适用法律允许的最大范围内，开发者及其关联方、合作方、许可方不对因使用或无法使用本应用而引起的任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于：  
+在适用法律允许的最大范围内，开发者不对因使用或无法使用本应用而引起的任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于：  
 
 - 数据丢失或损坏  
 - 第三方服务故障或内容错误  
@@ -103,7 +103,7 @@ The Application is provided “AS IS” without warranties of any kind, express 
 - 服务中断或功能不可用  
 - 经济损失、收入损失、商业中断、预期利益损失或其他财务损害  
 
-To the fullest extent permitted by applicable law, the developers and their affiliates, partners, and licensors shall not be liable for any direct, indirect, incidental, special, punitive, or consequential damages arising out of or in connection with your use of or inability to use the Application, including but not limited to:
+To the fullest extent permitted by applicable law, the developers shall not be liable for any direct, indirect, incidental, special, punitive, or consequential damages arising out of or in connection with your use of or inability to use the Application, including but not limited to:
 
 - Loss or corruption of data  
 - Failures or inaccuracies in third-party services  
