@@ -15,8 +15,6 @@ NoteWizard（以下简称“我们”）致力于保护您的隐私。本隐私�
 
 请仔细阅读本隐私政策。如果您不同意我们的政策和做法，请不要使用我们的应用程序。
 
----
-
 NoteWizard (“we”, “our”, or “us”) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our application.
 
 Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not use the application.
@@ -32,8 +30,6 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 - 我们不收集、不传输，也不在服务器上存储您的笔记内容  
 - 您对自己的笔记拥有完全的控制权  
 
----
-
 All notes and documents you create are stored locally on your device.  
 We do not collect, transmit, or store your note content on our servers.  
 You retain full control over your notes at all times.
@@ -47,17 +43,12 @@ You retain full control over your notes at all times.
 - 笔记存储路径  
 - 其他应用程序设置  
 
----
-
 We store certain application preferences locally on your device to provide a personalized user experience, such as theme selection, language preference, font settings, and storage paths.
 
 ---
 
 #### AI Configuration | AI 配置
 - 如果您启用 AI 写作助手，相关 API Key 及配置参数将仅以加密形式存储在您的本地设备中  
-
----
-
 If you enable the AI writing assistant, your API keys and related configuration data are encrypted and stored locally on your device only.
 
 ---
@@ -68,9 +59,6 @@ If you enable the AI writing assistant, your API keys and related configuration 
 - NoteWizard 会通过 GitHub 的公共 API 定期检查软件更新  
 - 此过程中可能会向 GitHub 服务器传输基本系统信息（如操作系统类型）  
 - 不包含任何可识别个人身份的信息或笔记数据  
-
----
-
 NoteWizard periodically checks for updates via GitHub’s public API.  
 This process may transmit basic system information (such as operating system type) and does not include any personal or note data.
 
@@ -87,9 +75,6 @@ This process may transmit basic system information (such as operating system typ
 2. **法律与合规**
    - 遵守适用的法律法规  
    - 保护我们的合法权益  
-
----
-
 We use the collected information solely to:
 - Provide and maintain application functionality  
 - Apply your preferences and settings  
@@ -104,8 +89,6 @@ We use the collected information solely to:
 - 笔记存储位置由您自行指定  
 - 除非您主动共享，否则我们无法访问您的数据  
 
----
-
 By default, all notes are stored locally on your device in a directory you choose.  
 We have no access to your notes unless you explicitly share them.
 
@@ -115,8 +98,6 @@ We have no access to your notes unless you explicitly share them.
 - 支持 **AES-256-GCM 本地加密**（可选）  
 - 所有加密与解密操作均在本地完成  
 - 定期发布安全更新
-
----
 
 We implement appropriate technical and organizational measures, including optional AES-256-GCM local encryption, and regular security updates.
 
@@ -129,17 +110,12 @@ We implement appropriate technical and organizational measures, including option
 - 我们不转发、不存储相关数据  
 - 数据处理受第三方服务商隐私政策约束  
 
----
-
 If enabled, note content is sent directly from your device to your selected LLM provider. We do not store or relay this data.
 
 ---
 
 ### GitHub (Updates) | GitHub（更新检查）
 - 用于检查应用程序版本更新  
-
----
-
 GitHub is used solely for checking software updates.
 
 ---
@@ -148,8 +124,6 @@ GitHub is used solely for checking software updates.
 
 - **笔记内容**：保留至您主动删除  
 - **应用设置**：保留至您卸载应用  
-
----
 
 Note content is retained until you delete it.  
 Application settings remain until the application is uninstalled.
@@ -161,8 +135,6 @@ Application settings remain until the application is uninstalled.
 ### 7.1 Access & Portability | 访问与可携带性
 - 您可以随时访问和导出您的笔记  
 
----
-
 You have the right to access and export your data at any time.
 
 ---
@@ -170,8 +142,6 @@ You have the right to access and export your data at any time.
 ### 7.2 Deletion | 删除权
 - 您可以删除笔记并清空回收站  
 - 卸载应用不会自动删除您的笔记  
-
----
 
 You may delete notes at any time. Uninstalling the app does not automatically remove your data.
 
@@ -181,8 +151,6 @@ You may delete notes at any time. Uninstalling the app does not automatically re
 - 欧盟或加州用户享有额外权利  
 - 可通过联系我们行使相关权利  
 
----
-
 Users in the EU or California may have additional rights under GDPR or CCPA.
 
 ---
@@ -190,9 +158,6 @@ Users in the EU or California may have additional rights under GDPR or CCPA.
 ## 8. Children’s Privacy | 儿童隐私
 
 NoteWizard 不适用于 13 岁以下儿童。  
-
----
-
 NoteWizard is not intended for children under 13.
 
 ---
@@ -201,9 +166,6 @@ NoteWizard is not intended for children under 13.
 
 我们可能会不时更新本隐私政策，并在顶部更新“最后更新”日期。  
 继续使用应用即表示您接受更新后的政策。
-
----
-
 We may update this Privacy Policy from time to time. Continued use of the application constitutes acceptance of the updated policy.
 
 ---
@@ -238,8 +200,6 @@ https://github.com/jetyu/NoteWizard/issues
 
 尽管我们采取合理措施保护您的隐私，但任何传输或存储方式都无法保证 100% 安全。  
 您需自行承担使用本应用的风险。
-
----
 
 While we strive to protect your privacy, no method of transmission or storage is completely secure. Use the application at your own risk.
 
