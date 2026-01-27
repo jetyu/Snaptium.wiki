@@ -5,40 +5,23 @@
 ---
 
 ### Getting Started | 快速开始
-- [Installation | 安装](Installation)
-- [Quick Start | 快速上手](Quick-Start)
+- [Installation | 安装](01_Installation)
+- [Quick Start | 快速上手](02_Quick-Start)
 
 ---
 
 ### User Documentation | 用户文档
-- [User Guide | 用户指南](User-Guide)
-- [Notes Management | 笔记管理](Notes-Management)
-- [Search | 搜索](Search)
-- [Backup & Restore | 备份与恢复](Backup-and-Restore)
-- [Import & Export | 导入与导出](Import-and-Export)
-- [AI Configuration | AI 配置说明](AI-Configuration)
+- [User Guide | 用户指南](03_User-Guide)
+- [Import & Export | 导入与导出](04_Import-and-Export)
+- [AI Configuration | AI 配置](05_AI-Configuration)
 
 ---
 
-### FAQ
-- [Frequently Asked Questions](FAQ)
+### FAQ | 常见问题
+- [Frequently Asked Questions](06_Frequently-Asked-Questions)
 
 ---
 
-### Developer Documentation | 开发者文档
-- [Developer Guide](Developer-Guide)
-- [Project Structure](Project-Structure)
-- [Build & Run](Build-and-Run)
-- [Architecture](Architecture)
-
----
-
-### Project | 项目
-- [Roadmap](Roadmap)
-- [Changelog](Changelog)
-
----
-
-### Community & Security | 社区与安全
-- [Contributing](Contributing)
-- [Security](Security)
+### Legal | 法律条款
+- [Privacy Policy | 隐私政策](07_Privacy-Policy)
+- [Terms of Service | 用户协议](08_Terms-of-Service)
