@@ -74,8 +74,8 @@ API keys are stored **encrypted locally** and are never uploaded, synced, or sha
 | `gemini-3-flash` | `<api-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent` |
 | `deepseek-chat` | `<api-key>` | `https://api.deepseek.com/chat/completions` |
 | `qwen-plus` | `<api-key>` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
-| `qwen/qwen3-4b:free (openrouter)` | `<api-key>` | `https://openrouter.ai/api/v1/chat/completions` |
-| `openai-compatible-model` | `<api-key>` | `https://{openai-provider-domain}/v1/chat/completions` |
+| `qwen/qwen3-4b:free` | `<api-key>` | `https://openrouter.ai/api/v1/chat/completions` |
+| `compatible-model` | `<api-key>` | `https://{provider-domain}/v1/chat/completions` |
 
 
 
