@@ -101,7 +101,7 @@ We provide **industry-grade local encryption** to protect sensitive notes and en
 - A unique **Recovery Key** is generated when encryption is enabled for the first time.  
 - Store this key securely, such as in a password manager or offline backup.
 
-> **重要提示 | Important Notice**  
+> **Important Notice | 重要提示**  
 > NoteWizard 不会存储您的密码或恢复密钥。  
 > 如果您同时丢失了密码与恢复密钥，加密数据将永久无法恢复。  
 >
