@@ -68,13 +68,13 @@ API keys are stored **encrypted locally** and are never uploaded, synced, or sha
 
 | Model/模型 | Key/密钥 | Endpoint/接口 |
 |------------------|-----------------|--------------------------|
-| `gpt-5` | `key` | `https://api.openai.com/v1/chat/completions` |
-| `gemini-3-pro` | `key` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` |
-| `deepseek-chat` | `key` | `https://api.deepseek.com/chat/completions` |
-| `qwen-plus` | `key` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
-| `qwen/qwen3-4b:free` | `key` | `https://openrouter.ai/api/v1/chat/completions` |
-| `grok-4` | `key` | `https://api.x.ai/v1/chat/completions` |
-| `compatible-model` | `key` | `https://{domain}/v1/chat/completions` |
+| `gpt-5` | `api-key` | `https://api.openai.com/v1/chat/completions` |
+| `gemini-3-pro` | `api-key` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` |
+| `deepseek-chat` | `api-key` | `https://api.deepseek.com/chat/completions` |
+| `qwen-plus` | `api-key` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
+| `qwen/qwen3-4b:free` | `api-key` | `https://openrouter.ai/api/v1/chat/completions` |
+| `grok-4` | `api-key` | `https://api.x.ai/v1/chat/completions` |
+| `compatible-model` | `api-key` | `https://{domain}/v1/chat/completions` |
 
 ---
 
