@@ -48,6 +48,7 @@ The Application does not provide cloud-based note storage by default.
 - 您具备签署并履行本协议的法律能力  
 
 You represent and warrant that:
+
 - You are at least 13 years old  
 - If you are under the age of legal majority, you have obtained parental or guardian consent  
 - You have the legal capacity to enter into this agreement  
@@ -66,6 +67,7 @@ You represent and warrant that:
 您对通过本应用创建、存储或处理的所有内容承担全部责任。
 
 You agree to:
+
 - Comply with all applicable laws and regulations  
 - Not use the Application for illegal, infringing, or abusive activities  
 - Not attempt to reverse engineer, disrupt, or misuse the Application  
@@ -82,7 +84,8 @@ You are solely responsible for all content you create or manage using the Applic
 - 除非您主动启用第三方服务，否则您的数据不会离开您的设备  
 
 You retain full ownership of all notes, content, and data you create.  
-The Application does not claim any ownership rights over your content.
+The Application does not claim any ownership rights over your content.  
+Your data remains on your device unless you explicitly enable third-party services.
 
 ---
 
@@ -95,7 +98,9 @@ The Application does not claim any ownership rights over your content.
 - 您与第三方服务商之间的任何纠纷与我们无关  
 
 The Application may integrate with third-party services.  
-Such services are governed by their own terms and privacy policies, and we are not responsible for their availability, accuracy, or security.
+Such services are governed by their own terms and privacy policies.  
+We are not responsible for their availability, accuracy, or security.  
+Any disputes between you and third-party providers are independent of us.
 
 ---
 
@@ -108,7 +113,8 @@ Such services are governed by their own terms and privacy policies, and we are n
 - 未经明确许可，您不得将本应用整体作为闭源商业产品重新分发  
 
 The Application as a whole (including its name, user interface, icons, interaction design, and documentation structure) is protected by applicable intellectual property laws.  
-You are granted a non-exclusive, revocable right to use the Application in accordance with these Terms.
+You are granted a non-exclusive, revocable right to use the Application in accordance with these Terms.  
+You may not redistribute the Application as a closed-source commercial product without explicit permission.
 
 ---
 
@@ -135,6 +141,7 @@ Nothing in these Terms of Service limits, modifies, or replaces the rights grant
 您在变更后继续使用本应用，即视为接受更新后的协议。
 
 We may update the Application or these Terms from time to time.  
+Significant changes will be indicated by updating the “Last Updated” date at the top of this document.  
 Continued use of the Application constitutes acceptance of the updated Terms.
 
 ---
@@ -147,7 +154,11 @@ Continued use of the Application constitutes acceptance of the updated Terms.
 - 特定用途适用性  
 - 无错误或不中断运行  
 
-The Application is provided “AS IS”, without warranties of any kind, express or implied.
+The Application is provided “AS IS”, without warranties of any kind, express or implied, including but not limited to:
+
+- Merchantability  
+- Fitness for a particular purpose  
+- Error-free or uninterrupted operation
 
 ---
 
@@ -155,7 +166,7 @@ The Application is provided “AS IS”, without warranties of any kind, express
 
 在法律允许的最大范围内，我们不对因使用或无法使用本应用而产生的任何间接、附带、特殊或后果性损失承担责任，包括但不限于数据丢失或业务中断。
 
-To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of the Application.
+To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of or inability to use the Application, including but not limited to data loss or business interruption.
 
 ---
 
@@ -169,14 +180,17 @@ To the maximum extent permitted by law, we shall not be liable for any indirect,
 - 责任限制  
 
 You may stop using the Application at any time.  
-Certain provisions of these Terms will survive termination.
+This agreement will terminate upon your cessation of use, but the following provisions will survive:
+
+- Intellectual Property  
+- Disclaimer of Warranties  
+- Limitation of Liability
 
 ---
 
 ## 12. Governing Law | 适用法律
 
 本协议的解释与执行应遵循适用的法律法规，不排除强制性消费者保护法律的适用。
-
 
 These Terms shall be governed by applicable laws, without prejudice to mandatory consumer protection regulations.
 
@@ -188,5 +202,3 @@ These Terms shall be governed by applicable laws, without prejudice to mandatory
 
 **GitHub Issues**  
 https://github.com/jetyu/NoteWizard/issues
-
----
