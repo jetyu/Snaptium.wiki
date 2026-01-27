@@ -1,10 +1,11 @@
 # **Terms of Service | 用户协议**
 
-**Version:** 1.3  
-**Last Updated:** January 27, 2026  
 
-**协议版本:** 1.3  
-**最后更新:** 2026年1月27日
+更新版本：1.3  
+最后更新：2026 年 1 月 27 日  
+
+Version: 1.3  
+Last Updated: January 27, 2026  
 
 ---
 
