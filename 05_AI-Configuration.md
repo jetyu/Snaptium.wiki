@@ -61,7 +61,23 @@ Open the AI settings via:
 - NoteWizard 不会上传、同步或共享你的密钥  
 
 Configure **AI Model, API Key, API Endpoint**  ,   
-API keys are stored **encrypted locally** and are never uploaded, synced, or shared by NoteWizard.
+API keys are stored **encrypted locally** and are never uploaded, synced, or shared by NoteWizard.  
+
+**常见模型如下所示：**  
+**Common models are shown below：**
+
+| AI Model（模型） | API Key（密钥） | API Endpoint（接口地址） |
+|------------------|-----------------|--------------------------|
+| `gpt-5` | `<your-api-key>` | `https://api.openai.com/v1/chat/completions` |
+| `gpt-5-mini` | `<your-api-key>` | `https://api.openai.com/v1/chat/completions` |
+| `gemini-3-pro` | `<your-api-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` |
+| `gemini-3-flash` | `<your-api-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent` |
+| `deepseek-chat` | `<your-api-key>` | `https://api.deepseek.com/chat/completions` |
+| `qwen-plus` | `<your-api-key>` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
+| `qwen/qwen3-4b:free (openrouter)` | `<your-api-key>` | `https://openrouter.ai/api/v1/chat/completions` |
+| `openai-compatible-model` | `<your-api-key>` | `https://{openai-provider-domain}/v1/chat/completions` |
+
+
 
 ---
 
