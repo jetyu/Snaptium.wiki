@@ -1,11 +1,11 @@
 # Privacy Policy | 隐私政策
 
 **NoteWizard Team**  
-Version: 1.2  
-Last Updated: January 26, 2026  
+Version: 1.3  
+Last Updated: January 27, 2026  
 
-版本：1.2  
-最后更新：2026 年 1 月 26 日
+版本：1.3  
+最后更新：2026 年 1 月 27 日
 
 ---
 
@@ -13,11 +13,11 @@ Last Updated: January 26, 2026
 
 NoteWizard（以下简称“我们”）致力于保护您的隐私。本隐私政策说明了当您使用我们的应用程序时，我们如何收集、使用、披露和保护您的信息。
 
-请仔细阅读本隐私政策。如果您不同意我们的政策和做法，请不要使用我们的应用程序。
+请您在使用本应用前仔细阅读本政策。如果您不同意其中任何条款，请不要使用本应用。
 
 NoteWizard (“we”, “our”, or “us”) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our application.
 
-Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not use the application.
+Please read this policy carefully. If you do not agree with any part of it, please do not use the application.
 
 ---
 
@@ -25,148 +25,120 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 
 ### 2.1 Information You Provide Directly | 您直接提供的信息
 
-#### Note Content | 笔记内容
-- 您创建的所有笔记和文档均存储在您的本地设备中  
-- 我们不收集、不传输，也不在服务器上存储您的笔记内容  
-- 您对自己的笔记拥有完全的控制权  
+#### 笔记内容  
+您创建的所有笔记和文档均存储在您的本地设备中。我们不收集、不传输，也不在服务器上存储您的笔记内容，您对其拥有完全控制权。
 
-All notes and documents you create are stored locally on your device.  
-We do not collect, transmit, or store your note content on our servers.  
-You retain full control over your notes at all times.
+All notes and documents you create are stored locally on your device. We do not collect, transmit, or store your note content. You retain full control over your data.
 
----
+#### 用户偏好设置  
+我们会在本地保存您的应用偏好设置，包括主题、语言、字体、笔记路径等，以提升使用体验。
 
-#### User Preferences | 用户偏好设置
-- 主题设置（浅色 / 深色模式）  
-- 语言偏好  
-- 字体大小与字体类型  
-- 笔记存储路径  
-- 其他应用程序设置  
+We store your preferences locally, such as theme, language, font, and note path, to enhance your experience.
 
-We store certain application preferences locally on your device to provide a personalized user experience, such as theme selection, language preference, font settings, and storage paths.
+#### AI 配置  
+如启用 AI 写作助手，相关 API 密钥和配置参数将加密存储于本地设备，不会上传。
 
----
-
-#### AI Configuration | AI 配置
-- 如果您启用 AI 写作助手，相关 API Key 及配置参数将仅以加密形式存储在您的本地设备中  
-If you enable the AI writing assistant, your API keys and related configuration data are encrypted and stored locally on your device only.
+If you enable the AI assistant, your API keys and configuration are encrypted and stored locally, never uploaded.
 
 ---
 
 ### 2.2 Information Collected Automatically | 自动收集的信息
 
-#### Update Checks | 自动更新检查
-- NoteWizard 会通过 GitHub 的公共 API 定期检查软件更新  
-- 此过程中可能会向 GitHub 服务器传输基本系统信息（如操作系统类型）  
-- 不包含任何可识别个人身份的信息或笔记数据  
-NoteWizard periodically checks for updates via GitHub’s public API.  
-This process may transmit basic system information (such as operating system type) and does not include any personal or note data.
+#### 自动更新检查  
+应用会通过 GitHub 公共 API 检查更新，可能传输操作系统类型等基础信息，但不会包含任何个人数据或笔记内容。
+
+The app checks for updates via GitHub’s public API, which may transmit basic system info (e.g., OS type), but no personal or note data.
 
 ---
 
-## 3. How We Use Information | 我们如何使用您的信息
+## 3. How We Use Information | 我们如何使用信息
 
 我们收集的信息仅用于以下目的：
 
-1. **提供和维护服务**
-   - 确保应用程序正常运行  
-   - 保存并应用您的偏好设置  
+- 提供和维护应用功能  
+- 应用您的偏好设置  
+- 遵守法律义务，保护合法权益  
 
-2. **法律与合规**
-   - 遵守适用的法律法规  
-   - 保护我们的合法权益  
 We use the collected information solely to:
-- Provide and maintain application functionality  
-- Apply your preferences and settings  
-- Comply with legal obligations and protect our legitimate interests  
+
+- Provide and maintain app functionality  
+- Apply your preferences  
+- Comply with legal obligations and protect our rights
 
 ---
 
 ## 4. Data Storage and Security | 数据存储与安全
 
-### 4.1 Local Storage | 本地存储
-- 默认情况下，所有笔记仅存储在您的本地设备中  
-- 笔记存储位置由您自行指定  
-- 除非您主动共享，否则我们无法访问您的数据  
+### 本地存储  
+所有笔记默认仅保存在您的设备上，存储路径由您指定。除非您主动共享，我们无法访问您的数据。
 
-By default, all notes are stored locally on your device in a directory you choose.  
-We have no access to your notes unless you explicitly share them.
+All notes are stored locally on your device in a path you choose. We have no access to your data unless you share it.
 
----
+### 安全措施  
+我们支持可选的 **AES-256-GCM 本地加密**，所有加解密操作均在本地完成，并定期发布安全更新。
 
-### 4.2 Security Measures | 安全措施
-- 支持 **AES-256-GCM 本地加密**（可选）  
-- 所有加密与解密操作均在本地完成  
-- 定期发布安全更新
-
-We implement appropriate technical and organizational measures, including optional AES-256-GCM local encryption, and regular security updates.
+We support optional **AES-256-GCM local encryption**, with all encryption handled locally. Security updates are released regularly.
 
 ---
 
 ## 5. Third-Party Services | 第三方服务
 
-### AI Writing Assistant | AI 写作助手
-- 启用后，相关笔记内容将直接从您的设备发送至您配置的 LLM 服务商  
-- 我们不转发、不存储相关数据  
-- 数据处理受第三方服务商隐私政策约束  
+### AI 写作助手  
+启用后，笔记内容将直接从您的设备发送至您配置的 LLM 服务商。我们不转发、不存储相关数据，数据处理受第三方隐私政策约束。
 
-If enabled, note content is sent directly from your device to your selected LLM provider. We do not store or relay this data.
+If enabled, note content is sent directly to your configured LLM provider. We do not relay or store this data. Processing is governed by the provider’s privacy policy.
 
----
+### GitHub（更新检查）  
+仅用于检查应用版本更新，不涉及用户数据。
 
-### GitHub (Updates) | GitHub（更新检查）
-- 用于检查应用程序版本更新  
-GitHub is used solely for checking software updates.
+Used solely to check for version updates. No user data is involved.
 
 ---
 
 ## 6. Data Retention | 数据保留
 
-- **笔记内容**：保留至您主动删除  
-- **应用设置**：保留至您卸载应用  
+- 笔记内容：保留至您主动删除  
+- 应用设置：保留至您卸载应用  
 
 Note content is retained until you delete it.  
-Application settings remain until the application is uninstalled.
+App settings remain until the app is uninstalled.
 
 ---
 
-## 7. Your Privacy Rights | 您的隐私权
+## 7. Your Privacy Rights | 您的隐私权利
 
-### 7.1 Access & Portability | 访问与可携带性
-- 您可以随时访问和导出您的笔记  
+### 访问与导出  
+您可以随时访问并导出您的笔记数据。
 
-You have the right to access and export your data at any time.
+You may access and export your notes at any time.
 
----
+### 删除权  
+您可删除笔记并清空回收站。卸载应用不会自动删除笔记。
 
-### 7.2 Deletion | 删除权
-- 您可以删除笔记并清空回收站  
-- 卸载应用不会自动删除您的笔记  
+You may delete notes and empty the recycle bin. Uninstalling the app does not remove your notes.
 
-You may delete notes at any time. Uninstalling the app does not automatically remove your data.
+### GDPR 与 CCPA 权利  
+欧盟或加州用户享有访问、更正、删除、限制处理、反对处理、数据可携带等额外权利。您可通过联系我们行使这些权利。
 
----
-
-### 7.3 GDPR & CCPA Rights | 数据主体权利
-- 欧盟或加州用户享有额外权利  
-- 可通过联系我们行使相关权利  
-
-Users in the EU or California may have additional rights under GDPR or CCPA.
+Users in the EU or California may have additional rights under GDPR or CCPA, including access, correction, deletion, restriction, objection, and data portability. Contact us to exercise these rights.
 
 ---
 
 ## 8. Children’s Privacy | 儿童隐私
 
-NoteWizard 不适用于 13 岁以下儿童。  
-NoteWizard is not intended for children under 13.
+NoteWizard 不适用于 13 岁以下儿童。我们不会有意收集任何儿童信息。  
+如您是家长或监护人，并发现儿童正在使用本应用，请采取适当措施停止其使用。
+
+NoteWizard is not intended for children under the age of 13. We do not knowingly collect any information from children.  
+If you are a parent or guardian and become aware that a child is using the application, please take appropriate steps to discontinue their use.  
 
 ---
 
 ## 9. Changes to This Policy | 隐私政策的更改
 
-我们可能会不时更新本隐私政策，并在顶部更新“最后更新”日期。  
-继续使用应用即表示您接受更新后的政策。
-We may update this Privacy Policy from time to time. Continued use of the application constitutes acceptance of the updated policy.
+我们可能会不时更新本政策，并在顶部更新“最后更新”日期。继续使用应用即表示您接受更新后的政策。
+
+We may update this policy from time to time. The “Last Updated” date will reflect changes. Continued use of the app indicates your acceptance.
 
 ---
 
@@ -179,28 +151,29 @@ https://github.com/jetyu/NoteWizard/issues
 
 ---
 
-## 11. Regional Additions | 按地区的附加信息
+## 11. Regional Additions | 地区附加条款
 
-### 11.1 European Union (GDPR) | 欧盟（GDPR）
-您享有访问、更正、删除、限制处理、数据可携带、反对和投诉等权利。
+### 欧盟（GDPR）  
+您享有访问、更正、删除、限制处理、数据可携带、反对处理和投诉等权利。
 
----
+You have rights under GDPR including access, correction, deletion, restriction, portability, objection, and complaint.
 
-### 11.2 California (CCPA) | 加州（CCPA）
-您享有知情、删除、选择退出和非歧视权利。
+### 加州（CCPA）  
+您享有知情、删除、选择退出销售和非歧视权利。
 
----
+You have rights under CCPA including the right to know, delete, opt-out of sale, and non-discrimination.
 
-### 11.3 Other Jurisdictions | 其他司法辖区
-其他地区可能适用类似隐私权利。
+### 其他地区  
+其他司法辖区可能适用类似隐私权利，具体请参照当地法律。
+
+Other jurisdictions may grant similar rights under local laws.
 
 ---
 
 ## 12. Disclaimer | 免责声明
 
-尽管我们采取合理措施保护您的隐私，但任何传输或存储方式都无法保证 100% 安全。  
-您需自行承担使用本应用的风险。
+尽管我们采取合理措施保护您的数据，但任何传输或存储方式都无法保证 100% 安全。您需自行承担使用本应用的风险。
 
-While we strive to protect your privacy, no method of transmission or storage is completely secure. Use the application at your own risk.
+While we take reasonable steps to protect your data, no method of transmission or storage is 100% secure. Use of the application is at your own risk.
 
 ---
