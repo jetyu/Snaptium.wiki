@@ -1,11 +1,11 @@
 # Terms of Service | 用户协议
 
 **NoteWizard Team**  
-Version: 1.1  
-Last Updated: January 24, 2026  
+Version: 1.2  
+Last Updated: January 27, 2026  
 
-版本：1.1  
-最后更新：2026 年 1 月 24 日
+版本：1.2  
+最后更新：2026 年 1 月 27 日
 
 ---
 
@@ -43,13 +43,11 @@ The Application does not provide cloud-based note storage by default.
 
 您确认并保证：
 
-- 您至少年满 13 周岁  
 - 若您未达到所在司法辖区的法定成年年龄，您已获得监护人同意  
 - 您具备签署并履行本协议的法律能力  
 
 You represent and warrant that:
 
-- You are at least 13 years old  
 - If you are under the age of legal majority, you have obtained parental or guardian consent  
 - You have the legal capacity to enter into this agreement  
 
@@ -89,18 +87,33 @@ Your data remains on your device unless you explicitly enable third-party servic
 
 ---
 
-## 6. Third-Party Services | 第三方服务
+## 6. Third-Party Services & AI Features | 第三方服务与 AI 功能
 
-本应用可能允许您集成第三方服务（如 AI 大语言模型服务商）：
+本应用可能允许您集成第三方服务（如 AI 大语言模型服务商）以扩展功能。您理解并同意：
 
-- 第三方服务受其各自的服务条款和隐私政策约束  
-- 我们不对第三方服务的可用性、准确性或安全性承担责任  
-- 您与第三方服务商之间的任何纠纷与我们无关  
+- 所有与第三方服务交互的数据将直接从您的设备发送至您所配置的服务商；
+- 数据传输和处理行为完全受第三方服务商的隐私政策和服务条款约束；
+- 我们不对第三方服务的可用性、准确性、安全性或合规性承担责任；
+- 您与第三方服务商之间的任何纠纷与我们无关。
 
-The Application may integrate with third-party services.  
-Such services are governed by their own terms and privacy policies.  
-We are not responsible for their availability, accuracy, or security.  
-Any disputes between you and third-party providers are independent of us.
+特别地，如您启用 AI 写作辅助功能：
+
+- 我们不会存储、转发或分析任何相关数据；
+- 由于第三方服务的使用可能导致的数据泄露、丢失、误用或其他不可预见的后果，开发者不承担任何责任；
+- 您应自行评估并承担使用 AI 服务所带来的全部风险，包括但不限于敏感信息暴露、内容生成错误、服务中断或第三方政策变更等。
+
+The Application may integrate with third-party services (e.g., large language model providers) to extend functionality. You acknowledge and agree that:
+
+- All data exchanged with such services is transmitted directly from your device to the provider you configure;
+- Data transmission and processing are governed solely by the third party’s privacy policy and terms of service;
+- We are not responsible for the availability, accuracy, security, or compliance of third-party services;
+- Any disputes between you and third-party providers are independent of us.
+
+Specifically, if you enable the AI writing assistant:
+
+- We do not store, relay, or analyze any related data;
+- The developers shall not be held liable for any data leakage, loss, misuse, or unforeseen consequences resulting from the use of third-party AI services;
+- You are solely responsible for evaluating and assuming all risks associated with AI features, including but not limited to exposure of sensitive content, generation errors, service interruptions, or changes in third-party policies.
 
 ---
 
@@ -115,8 +128,6 @@ Any disputes between you and third-party providers are independent of us.
 The Application as a whole (including its name, user interface, icons, interaction design, and documentation structure) is protected by applicable intellectual property laws.  
 You are granted a non-exclusive, revocable right to use the Application in accordance with these Terms.  
 You may not redistribute the Application as a closed-source commercial product without explicit permission.
-
----
 
 ### 7.2 Source Code (MIT License) | 源代码（MIT 协议）
 
@@ -164,41 +175,10 @@ The Application is provided “AS IS”, without warranties of any kind, express
 
 ## 10. Limitation of Liability | 责任限制
 
-在法律允许的最大范围内，我们不对因使用或无法使用本应用而产生的任何间接、附带、特殊或后果性损失承担责任，包括但不限于数据丢失或业务中断。
+在法律允许的最大范围内，我们不对因使用或无法使用本应用而产生的任何间接、附带、特殊或后果性损失承担责任，包括但不限于数据丢失、业务中断、收入损失或其他经济损害。
 
-To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of or inability to use the Application, including but not limited to data loss or business interruption.
+您理解并同意，因设备故障、操作失误、加密失败、第三方服务异常或其他不可预见的技术问题导致的数据丢失、笔记不可访问或内容损坏，可能会引发金钱损失、商业损害或其他后果。对此，开发者不承担任何直接或间接责任，所有风险由用户自行承担。
 
----
+To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of or inability to use the Application, including but not limited to data loss, business interruption, loss of income, or other financial damages.
 
-## 11. Termination | 协议终止
-
-您可随时停止使用本应用并删除相关文件。  
-本协议在您停止使用后终止，但以下条款仍然有效：
-
-- 知识产权  
-- 免责声明  
-- 责任限制  
-
-You may stop using the Application at any time.  
-This agreement will terminate upon your cessation of use, but the following provisions will survive:
-
-- Intellectual Property  
-- Disclaimer of Warranties  
-- Limitation of Liability
-
----
-
-## 12. Governing Law | 适用法律
-
-本协议的解释与执行应遵循适用的法律法规，不排除强制性消费者保护法律的适用。
-
-These Terms shall be governed by applicable laws, without prejudice to mandatory consumer protection regulations.
-
----
-
-## 13. Contact Us | 联系我们
-
-如对本用户协议有任何疑问，请通过以下方式联系我们：
-
-**GitHub Issues**  
-https://github.com/jetyu/NoteWizard/issues
+You acknowledge and agree that any data loss, inaccessibility, or corruption—whether caused by device failure, user error, encryption failure, third-party service issues, or other unforeseen technical problems—may result in monetary loss, commercial harm, or
