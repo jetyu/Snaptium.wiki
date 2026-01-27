@@ -82,16 +82,16 @@ All data is stored locally by default, giving users full control over their note
 安全是 NoteWizard 的基石。  
 Security is a core foundation of NoteWizard.
 
-我们为敏感笔记提供 **工业级强度的本地加密保护**，确保数据始终掌握在用户自己手中。  
+我们为笔记提供 **工业级强度的本地加密保护**，确保数据始终掌握在用户自己手中。  
 We provide **industry-grade local encryption** to protect sensitive notes and ensure full user control over data.
 
 ### Local Encryption | 本地加密
 
 - 应用采用 **AES-256-GCM** 算法，在设备端对笔记数据进行加密。  
-- 启用后，所有加密笔记仅以密文形式存储在硬盘中，即使文件被复制或窃取，也无法被读取。  
+- 启用后，所有加密笔记内容仅以 **密文形式** 存储在硬盘中，即使文件被复制或窃取，也无法被读取。  
 
 - Notes are encrypted locally using **AES-256-GCM** encryption.  
-- Once enabled, encrypted notes are stored as ciphertext on disk and cannot be read even if files are stolen.
+- Once enabled, encrypted notes are stored as **CIPHERTEXT** on disk and cannot be read even if files are stolen.
 
 ### Recovery Key | 恢复密钥
 
