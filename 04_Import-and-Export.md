@@ -23,8 +23,7 @@ Backup, import, and export features are essential for data safety and long-term 
 - 兼容主流编辑器与工具  
 - 适合单篇笔记导入导出与跨工具使用  
 
-Standard Markdown format:
-
+- Standard Markdown format
 - Compatible with most editors and tools  
 - Ideal for single-note export or cross-tool migration
 
@@ -38,7 +37,7 @@ Standard Markdown format:
 
 The NoteWizard Package format:
 
-- Proprietary `.nwp` format  
+- NoteWizard Proprietary `.nwp` format  
 - Contains all notes, structure, and metadata  
 - Recommended for full backup and device migration
 
@@ -48,11 +47,11 @@ The NoteWizard Package format:
 
 ### Import Markdown | 导入 Markdown
 
-1. 选择 **文件 → 打开**（或 `Ctrl + O`）  
+1. 选择 **文件 → 打开** 
 2. 选择 `.md` 文件  
 3. 文件内容将加载到编辑器中  
 
-1. Select **File → Open** (or `Ctrl + O`)  
+1. Select **File → Open**
 2. Choose a `.md` file  
 3. The content will be loaded into the editor
 
@@ -71,11 +70,11 @@ Importing a `.nwp` file restores the full dataset, including structure and metad
 
 ### Export Steps | 导出步骤
 
-1. 选择 **文件 → 导出**（或 `Ctrl + E`）  
+1. 选择 **文件 → 导出**
 2. 选择导出格式  
 3. 指定保存位置并完成导出  
 
-1. Select **File → Export** (or `Ctrl + E`)  
+1. Select **File → Export**
 2. Choose an export format  
 3. Select a destination and complete the export
 
@@ -131,7 +130,7 @@ This method requires that you have **previously saved your Recovery Key**.
 
 #### Recovery Steps | 恢复步骤
 
-1. 打开文件：  
+1. 以Windows系统为例，打开文件：  
    `C:\Users\<用户名>\Documents\NoteWizard\meta.json`
 
 2. 使用文本编辑器编辑该文件，新增字段：  
@@ -139,7 +138,7 @@ This method requires that you have **previously saved your Recovery Key**.
 
 3. 保存文件并重启 NoteWizard  
 
-应用将使用该 **临时恢复密钥** 尝试完成解密。
+应用将使用该 **临时恢复密钥** 尝试完成解密。 **重启后该字段会被删除。** 
 
 After restarting, NoteWizard will attempt to decrypt data using the temporary recovery key.
 
