@@ -73,7 +73,8 @@ API keys are stored **encrypted locally** and are never uploaded, synced, or sha
 | `deepseek-chat` | `key` | `https://api.deepseek.com/chat/completions` |
 | `qwen-plus` | `key` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
 | `qwen/qwen3-4b:free` | `key` | `https://openrouter.ai/api/v1/chat/completions` |
-| `compatible-model` | `key` | `https://{provider-domain}/v1/chat/completions` |
+| `grok-4` | `key` | `https://api.x.ai/v1/chat/completions` |
+| `compatible-model` | `key` | `https://{domain}/v1/chat/completions` |
 
 ---
 
