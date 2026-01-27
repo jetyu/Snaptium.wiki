@@ -68,13 +68,13 @@ API keys are stored **encrypted locally** and are never uploaded, synced, or sha
 
 | Model |  Key | Endpoint | Comment |
 |--------------|---------------|-------------------------|------|
-| **gpt-5** | `secret-key` | `https://api.openai.com/v1/chat/completions` | OpenAI 官方模型 |
-| **gemini-3-pro** | `secret-key` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` | Google Gemini |
-| **deepseek-chat** | `secret-key` | `https://api.deepseek.com/chat/completions` | DeepSeek 对话模型 |
-| **qwen-plus** | `secret-key` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` | 阿里云通义千问 |
-| **qwen/qwen3-4b:free** | `secret-key` | `https://openrouter.ai/api/v1/chat/completions` | OpenRouter 免费模型 |
-| **grok-4** | `secret-key` | `https://api.x.ai/v1/chat/completions` | xAI Grok |
-| **compatible-model** | `secret-key` | `https://{domain}/v1/chat/completions` | OpenAI 兼容接口 |
+| **gpt-5** | `secret` | `https://api.openai.com/v1/chat/completions` | OpenAI 官方模型 |
+| **gemini-3-pro** | `secret` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` | Google Gemini |
+| **deepseek-chat** | `secret` | `https://api.deepseek.com/chat/completions` | DeepSeek 对话模型 |
+| **qwen-plus** | `secret` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` | 阿里云通义千问 |
+| **qwen/qwen3-4b:free** | `secret` | `https://openrouter.ai/api/v1/chat/completions` | OpenRouter 免费模型 |
+| **grok-4** | `secret` | `https://api.x.ai/v1/chat/completions` | xAI Grok |
+| **compatible-model** | `secret` | `https://{domain}/v1/chat/completions` | OpenAI 兼容接口 |
 
 
 ---
