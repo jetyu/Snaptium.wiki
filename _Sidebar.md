@@ -18,7 +18,7 @@
 ---
 
 ### FAQ | 常见问题
-- [Frequently Asked Questions](06_Frequently-Asked-Questions)
+- [FAQ | 常见问题](06_Frequently-Asked-Questions)
 
 ---
 
