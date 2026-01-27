@@ -7,8 +7,7 @@ This page answers the most frequently asked questions about using NoteWizard.
 
 ## General | 通用问题
 
-### 1. 笔记数据存储在哪里？  
-Where are my notes stored?
+### Where are my notes stored? | 笔记数据存储在哪里？
 
 默认情况下，NoteWizard 将所有笔记存储在本地文件系统中。  
 By default, NoteWizard stores all notes on your local file system.
@@ -22,8 +21,7 @@ You can view or change the storage location in **Preferences → General → Not
 
 ---
 
-### 2. NoteWizard 是否会上传我的数据到云端？  
-Does NoteWizard upload my data to the cloud?
+### Does NoteWizard upload my data to the cloud? | NoteWizard 是否会上传我的数据到云端？
 
 不会。  
 No.
@@ -33,8 +31,7 @@ NoteWizard follows a **local-first** design. All notes are stored locally by def
 
 ---
 
-### 3. 如何在多台设备之间同步笔记？  
-How can I sync notes across devices?
+### How can I sync notes across devices? | 如何在多台设备之间同步笔记？
 
 当前版本未内置云同步功能。  
 Cloud sync is not built-in at the moment.
@@ -49,8 +46,7 @@ A common workaround is:
 
 ## Notes & Editing | 笔记与编辑
 
-### 4. 支持哪些 Markdown 功能？  
-What Markdown features are supported?
+### What Markdown features are supported? | 支持哪些 Markdown 功能？
 
 NoteWizard 支持完整的 Markdown 语法，包括但不限于：  
 NoteWizard supports full Markdown syntax, including but not limited to:
@@ -66,8 +62,7 @@ NoteWizard supports full Markdown syntax, including but not limited to:
 
 ---
 
-### 5. 编辑的内容会自动保存吗？  
-Does NoteWizard auto-save my edits?
+### Does NoteWizard auto-save my edits? | 编辑的内容会自动保存吗？
 
 是的。  
 Yes.
@@ -77,8 +72,7 @@ NoteWizard auto-saves your edits in the background—no manual saving required.
 
 ---
 
-### 6. 删除的笔记可以恢复吗？  
-Can I recover deleted notes?
+### Can I recover deleted notes? | 删除的笔记可以恢复吗？
 
 可以。  
 Yes.
@@ -98,8 +92,7 @@ Deleted notes go to the recycle bin:
 
 ## Import & Export | 导入与导出
 
-### 7. 支持哪些导入和导出格式？  
-What import/export formats are supported?
+### What import/export formats are supported? | 支持哪些导入和导出格式？
 
 NoteWizard 支持以下格式：  
 NoteWizard supports the following formats:
@@ -117,8 +110,7 @@ See the **Backup & Restore** page for detailed instructions.
 
 ---
 
-### 8. 导出加密笔记是否需要恢复密钥？  
-Do I need a Recovery Key to export encrypted notes?
+### Do I need a Recovery Key to export encrypted notes? | 导出加密笔记是否需要恢复密钥？
 
 是的。  
 Yes.
@@ -130,8 +122,7 @@ If local encryption is enabled, you must provide the correct **Recovery Key** to
 
 ## Security & Encryption | 安全与加密
 
-### 9. NoteWizard 使用什么加密方式？  
-What encryption method does NoteWizard use?
+### What encryption method does NoteWizard use? | NoteWizard 使用什么加密方式？
 
 NoteWizard 使用 **AES-256-GCM** 算法进行设备端本地加密。  
 NoteWizard uses **AES-256-GCM** for device-side local encryption.
@@ -141,8 +132,7 @@ Encrypted data is stored as ciphertext and cannot be read without the correct ke
 
 ---
 
-### 10. 如果重装系统后无法解密笔记怎么办？  
-What if I can't decrypt my notes after reinstalling the system?
+### What if I can't decrypt my notes after reinstalling the system? | 如果重装系统后无法解密笔记怎么办？
 
 在 **你仍然保存了恢复密钥（Recovery Key）** 的前提下，可以使用 **临时紧急解密方法** 进行恢复。  
 If you still have your **Recovery Key**, you can use the **emergency decryption method** to recover your notes.
@@ -155,8 +145,7 @@ For detailed steps, see:
 
 ## Misc | 其他问题
 
-### 11. 如何更改界面语言？  
-How do I change the interface language?
+### How do I change the interface language? | 如何更改界面语言？
 
 1. 打开 **首选项** (`Ctrl + Shift + P`)  
    Open **Preferences** (`Ctrl + Shift + P`)  
@@ -167,12 +156,12 @@ How do I change the interface language?
 4. 重启应用  
    Restart the app
 
+NoteWizard 当前支持多种语言，包括中文、英文、日语等。  
 NoteWizard currently supports multiple languages including Chinese, English, Japanese, and more.
 
 ---
 
-### 12. 如何卸载 NoteWizard？  
-How do I uninstall NoteWizard?
+### How do I uninstall NoteWizard? | 如何卸载 NoteWizard？
 
 **Windows**  
 - 控制面板 → 程序和功能 → 卸载  
