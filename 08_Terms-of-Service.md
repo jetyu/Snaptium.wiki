@@ -16,8 +16,6 @@ Last Updated: January 24, 2026
 
 如果您不同意本协议的任何条款，请立即停止使用本应用。
 
----
-
 Welcome to NoteWizard (the “Application”).  
 By downloading, installing, accessing, or using the Application, you agree that you have read, understood, and accepted these Terms of Service.
 
@@ -35,8 +33,6 @@ NoteWizard 是一款本地优先（local-first）的笔记与写作工具，主�
 
 本应用默认不提供云端笔记存储服务，也不会主动上传您的笔记内容。
 
----
-
 NoteWizard is a local-first note-taking and writing application that provides features including local note creation, editing, management, search, export, and optional AI-assisted writing via third-party services.
 
 The Application does not provide cloud-based note storage by default.
@@ -50,8 +46,6 @@ The Application does not provide cloud-based note storage by default.
 - 您至少年满 13 周岁  
 - 若您未达到所在司法辖区的法定成年年龄，您已获得监护人同意  
 - 您具备签署并履行本协议的法律能力  
-
----
 
 You represent and warrant that:
 - You are at least 13 years old  
@@ -71,8 +65,6 @@ You represent and warrant that:
 
 您对通过本应用创建、存储或处理的所有内容承担全部责任。
 
----
-
 You agree to:
 - Comply with all applicable laws and regulations  
 - Not use the Application for illegal, infringing, or abusive activities  
@@ -89,8 +81,6 @@ You are solely responsible for all content you create or manage using the Applic
 - 本应用不会主张对您内容的任何权利  
 - 除非您主动启用第三方服务，否则您的数据不会离开您的设备  
 
----
-
 You retain full ownership of all notes, content, and data you create.  
 The Application does not claim any ownership rights over your content.
 
@@ -103,8 +93,6 @@ The Application does not claim any ownership rights over your content.
 - 第三方服务受其各自的服务条款和隐私政策约束  
 - 我们不对第三方服务的可用性、准确性或安全性承担责任  
 - 您与第三方服务商之间的任何纠纷与我们无关  
-
----
 
 The Application may integrate with third-party services.  
 Such services are governed by their own terms and privacy policies, and we are not responsible for their availability, accuracy, or security.
@@ -119,8 +107,6 @@ Such services are governed by their own terms and privacy policies, and we are n
 - 在遵守本协议和适用法律的前提下，您被授予非排他性、可撤销的使用权  
 - 未经明确许可，您不得将本应用整体作为闭源商业产品重新分发  
 
----
-
 The Application as a whole (including its name, user interface, icons, interaction design, and documentation structure) is protected by applicable intellectual property laws.  
 You are granted a non-exclusive, revocable right to use the Application in accordance with these Terms.
 
@@ -131,8 +117,6 @@ You are granted a non-exclusive, revocable right to use the Application in accor
 - 本应用的**源代码**以开源形式发布，并遵循 **MIT License**  
 - 您可根据 MIT License 的条款，自由使用、复制、修改、合并、发布、分发和商业化源代码  
 - 本《用户协议》**不限制、不修改、也不替代** MIT License 授予的任何权利  
-
----
 
 The **source code** of the Application is released under the **MIT License**.  
 Use, modification, or distribution of the source code is governed solely by the MIT License.  
@@ -150,8 +134,6 @@ Nothing in these Terms of Service limits, modifies, or replaces the rights grant
 如有重大变更，将通过更新本协议顶部的“最后更新”日期进行提示。  
 您在变更后继续使用本应用，即视为接受更新后的协议。
 
----
-
 We may update the Application or these Terms from time to time.  
 Continued use of the Application constitutes acceptance of the updated Terms.
 
@@ -165,8 +147,6 @@ Continued use of the Application constitutes acceptance of the updated Terms.
 - 特定用途适用性  
 - 无错误或不中断运行  
 
----
-
 The Application is provided “AS IS”, without warranties of any kind, express or implied.
 
 ---
@@ -174,8 +154,6 @@ The Application is provided “AS IS”, without warranties of any kind, express
 ## 10. Limitation of Liability | 责任限制
 
 在法律允许的最大范围内，我们不对因使用或无法使用本应用而产生的任何间接、附带、特殊或后果性损失承担责任，包括但不限于数据丢失或业务中断。
-
----
 
 To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of the Application.
 
@@ -190,8 +168,6 @@ To the maximum extent permitted by law, we shall not be liable for any indirect,
 - 免责声明  
 - 责任限制  
 
----
-
 You may stop using the Application at any time.  
 Certain provisions of these Terms will survive termination.
 
@@ -201,7 +177,6 @@ Certain provisions of these Terms will survive termination.
 
 本协议的解释与执行应遵循适用的法律法规，不排除强制性消费者保护法律的适用。
 
----
 
 These Terms shall be governed by applicable laws, without prejudice to mandatory consumer protection regulations.
 
