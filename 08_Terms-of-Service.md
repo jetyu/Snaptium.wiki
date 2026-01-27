@@ -1,8 +1,10 @@
 # **Terms of Service | 用户协议**
 
-**NoteWizard Team**  
 **Version:** 1.3  
 **Last Updated:** January 27, 2026  
+
+**协议版本:** 1.3  
+**最后更新:** 2026年1月27日
 
 ---
 
@@ -48,7 +50,7 @@ You retain full ownership of all notes, content, and data you create using the A
 
 ## **6. Third-Party Services | 第三方服务**
 
-本应用可能集成第三方服务。所有数据交互均直接从您的设备发送至您配置的服务商。我们不对该类服务的可用性、准确性或安全性负责。您与第三方之间的任何纠纷由您自行承担。  
+本应用集成第三方服务。所有数据交互均直接从您的设备发送至您配置的服务商。我们不对该类服务的可用性、准确性或安全性负责。您与第三方之间的任何纠纷由您自行承担。  
 
 The Application may integrate with third-party services. All data exchanged is transmitted directly from your device to the provider you configure. We are not responsible for the availability, accuracy, or security of such services. Disputes with third parties are your sole responsibility.
 
@@ -88,9 +90,29 @@ We may suspend or terminate your access at any time for any reason, including vi
 
 ## **10. Disclaimer and Limitation of Liability | 免责声明与责任限制**
 
-本应用按“现状”提供，不附带任何形式的明示或暗示保证。在法律允许的最大范围内，我们不对任何直接或间接损害承担责任，包括数据丢失、服务故障或第三方问题。  
+本应用按“现状”（AS IS）提供，不附带任何形式的明示或暗示保证，包括但不限于适销性、特定用途适用性、无错误或不中断运行的保证。  
 
-The Application is provided “AS IS” without warranties of any kind. To the fullest extent permitted by law, we are not liable for any direct or indirect damages, including data loss, service failure, or third-party issues.
+The Application is provided “AS IS” without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or error-free or uninterrupted operation.
+
+在适用法律允许的最大范围内，开发者及其关联方、合作方、许可方不对因使用或无法使用本应用而引起的任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于：  
+
+- 数据丢失或损坏  
+- 第三方服务故障或内容错误  
+- 设备故障、操作失误或安全漏洞  
+- 服务中断或功能不可用  
+- 经济损失、收入损失、商业中断、预期利益损失或其他财务损害  
+
+To the fullest extent permitted by applicable law, the developers and their affiliates, partners, and licensors shall not be liable for any direct, indirect, incidental, special, punitive, or consequential damages arising out of or in connection with your use of or inability to use the Application, including but not limited to:
+
+- Loss or corruption of data  
+- Failures or inaccuracies in third-party services  
+- Device malfunction, user error, or security breaches  
+- Service interruptions or feature unavailability  
+- Financial loss, loss of income, business interruption, loss of anticipated profits, or other monetary damages
+
+即使我们已被告知可能发生此类损害，亦不构成责任承担。所有使用风险由您自行承担。  
+
+Even if we have been advised of the possibility of such damages, we shall not be held liable. You assume all risks associated with your use of the Application.
 
 ---
 
