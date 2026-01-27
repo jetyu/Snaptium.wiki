@@ -66,7 +66,7 @@ API keys are stored **encrypted locally** and are never uploaded, synced, or sha
 **常见模型如下所示：**  
 **Common models are shown below：**
 
-| Model / 模型 |  Key / 密钥 | Endpoint / 接口 | Comment / 说明 |
+| Model |  Key | Endpoint | Comment |
 |--------------|---------------|-------------------------|------|
 | **gpt-5** | `secret-key` | `https://api.openai.com/v1/chat/completions` | OpenAI 官方模型 |
 | **gemini-3-pro** | `secret-key` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` | Google Gemini |
