@@ -131,6 +131,6 @@ These Terms are governed by the laws of your jurisdiction unless otherwise requi
 
 These Terms constitute the entire agreement between you and the developers. If any provision is found unenforceable, the remainder remains in effect.
 
-本协议可能提供多种语言版本。如中英文版本存在不一致，以中文版本为准，除非适用法律另有规定。  
+本协议提供多种语言版本。如中英文版本存在不一致，以中文版本为准，除非适用法律另有规定。  
 
-These Terms may be provided in multiple languages. In the event of inconsistency, the Chinese version shall prevail unless otherwise required by law.
+These Terms provided in multiple languages. In the event of inconsistency, the Chinese version shall prevail unless otherwise required by law.
