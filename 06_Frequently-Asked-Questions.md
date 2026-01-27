@@ -180,13 +180,12 @@ Uninstalling the app does not delete your notes.
 
 ## More Help | 更多帮助
 
-- GitHub 仓库 | GitHub Repository  
-  https://github.com/jetyu/NoteWizard
+如果你在这里没有找到答案，欢迎通过 GitHub Issues 提问。  
+If your question is not listed here, feel free to open an issue on GitHub.
 
 - 问题反馈 | Issue Tracker  
   https://github.com/jetyu/NoteWizard/issues
 
 ---
 
-如果你在这里没有找到答案，欢迎通过 GitHub Issues 提问。  
-If your question is not listed here, feel free to open an issue on GitHub.
+
