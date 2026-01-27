@@ -68,14 +68,14 @@ API keys are stored **encrypted locally** and are never uploaded, synced, or sha
 
 | AI Model（模型） | API Key（密钥） | API Endpoint（接口地址） |
 |------------------|-----------------|--------------------------|
-| `gpt-5` | `<your-api-key>` | `https://api.openai.com/v1/chat/completions` |
-| `gpt-5-mini` | `<your-api-key>` | `https://api.openai.com/v1/chat/completions` |
-| `gemini-3-pro` | `<your-api-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` |
-| `gemini-3-flash` | `<your-api-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent` |
-| `deepseek-chat` | `<your-api-key>` | `https://api.deepseek.com/chat/completions` |
-| `qwen-plus` | `<your-api-key>` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
-| `qwen/qwen3-4b:free (openrouter)` | `<your-api-key>` | `https://openrouter.ai/api/v1/chat/completions` |
-| `openai-compatible-model` | `<your-api-key>` | `https://{openai-provider-domain}/v1/chat/completions` |
+| `gpt-5` | `<api-key>` | `https://api.openai.com/v1/chat/completions` |
+| `gpt-5-mini` | `<api-key>` | `https://api.openai.com/v1/chat/completions` |
+| `gemini-3-pro` | `<yapi-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro:generateContent` |
+| `gemini-3-flash` | `<api-key>` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:generateContent` |
+| `deepseek-chat` | `<api-key>` | `https://api.deepseek.com/chat/completions` |
+| `qwen-plus` | `<api-key>` | `https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions` |
+| `qwen/qwen3-4b:free (openrouter)` | `<api-key>` | `https://openrouter.ai/api/v1/chat/completions` |
+| `openai-compatible-model` | `<api-key>` | `https://{openai-provider-domain}/v1/chat/completions` |
 
 
 
