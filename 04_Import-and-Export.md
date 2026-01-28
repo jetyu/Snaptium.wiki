@@ -22,6 +22,8 @@ Backup, import, and export features are essential for data safety and long-term 
 - 标准 Markdown 格式  
 - 兼容主流编辑器与工具  
 - 适合单篇笔记导入导出与跨工具使用  
+ 
+The Markdown format:  
 
 - Standard Markdown format
 - Compatible with most editors and tools  
@@ -47,14 +49,16 @@ The NoteWizard Package format:
 
 ### Import Markdown | 导入 Markdown
 
-1. 选择 **文件 → 打开** 
-2. 选择 `.md` 文件  
-3. 文件内容将加载到编辑器中  
+#### 导入步骤  
 
-1. Select **File → Open**
-2. Choose a `.md` file  
-3. The content will be loaded into the editor
-
+* 选择 **文件 → 打开** 
+* 选择 `.md` 文件  
+* 文件内容将加载到编辑器中
+    
+#### Import Steps  
+* Select **File → Open**
+* Choose a `.md` file  
+* The content will be loaded into the editor
 ---
 
 ### Import NoteWizard Package | 导入 NoteWizard 数据包
@@ -68,11 +72,13 @@ Importing a `.nwp` file restores the full dataset, including structure and metad
 
 ## Export Notes | 导出笔记
 
-### Export Steps | 导出步骤
+### 导出步骤
 
 1. 选择 **文件 → 导出**
 2. 选择导出格式  
 3. 指定保存位置并完成导出  
+
+### Export Steps  
 
 1. Select **File → Export**
 2. Choose an export format  
@@ -128,7 +134,7 @@ In certain situations, encrypted notes may become inaccessible, such as:
 
 This method requires that you have **previously saved your Recovery Key**.
 
-#### Recovery Steps | 恢复步骤
+#### 恢复步骤
 
 1. 以Windows系统为例，打开文件：  
    `C:\Users\<用户名>\Documents\NoteWizard\meta.json`
@@ -140,7 +146,19 @@ This method requires that you have **previously saved your Recovery Key**.
 
 应用将使用该 **临时恢复密钥** 尝试完成解密。 **重启后该字段会被删除。** 
 
-After restarting, NoteWizard will attempt to decrypt data using the temporary recovery key.
+#### Recovery Steps
+
+1. Taking Windows as an example, open the file:  
+
+   `C:\Users\<username>\Documents\NoteWizard\meta.json`
+
+2. Edit the file using a text editor and add the following field:  
+
+   `"tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"`
+
+3. Save the file and restart NoteWizard.  
+
+   The application will use this **temporary recovery key** to attempt decryption. **This field will be deleted after restarting.**
 
 ---
 
@@ -152,6 +170,6 @@ After restarting, NoteWizard will attempt to decrypt data using the temporary re
   "version": 1,
   "createdAt": 1768483861965,
   "lastOpenedAt": 1768483861965,
-  "tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX",
+  `"tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX",`  
   "encrypted": true
 }
