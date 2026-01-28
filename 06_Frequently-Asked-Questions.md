@@ -14,10 +14,10 @@ By default, NoteWizard stores all notes on your local file system.
 
 Windows 默认路径为：  
 On Windows, notes are stored in:  
-`C:\Users\<用户名>\Documents\NoteWizard`
+`C:\Users\<User>\Documents\NoteWizard`
 
 你可以在 **首选项 → 通用 → 笔记保存路径** 中查看或修改该位置。  
-You can view or change the storage location in **Preferences → General → Notes Location**.
+You can view or change the storage location in **Preferences → General → Notes Storage Path**.
 
 ---
 
