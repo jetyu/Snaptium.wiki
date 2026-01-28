@@ -42,7 +42,7 @@ NoteWizard supports multiple AI providers, including but not limited to:
 
 ## Configuration Steps | 配置步骤
 
-### 1. Open AI Settings | 打开 AI 配置面板
+打开 AI 配置面板
 
 - 使用快捷键：`Ctrl + Shift + P`  
 - 或通过菜单：**首选项 → AI 配置**  
@@ -56,9 +56,8 @@ Open the AI settings via:
 
 ### 2. Configure AI Service | 配置AI服务
 
-- 配置你要使用的**AI Model,  API Key 和 API Endpoint** 
-- API Key 会以 **加密形式存储在本地**  
-- NoteWizard 不会上传、同步或共享你的密钥  
+配置你要使用的**AI Model,  API Key 和 API Endpoint**   
+API Key 会以 **加密形式存储在本地**，NoteWizard 不会上传、同步或共享你的密钥  
 
 Configure **AI Model, API Key, API Endpoint**  ,   
 API keys are stored **encrypted locally** and are never uploaded, synced, or shared by NoteWizard.  
@@ -105,6 +104,8 @@ Optional advanced settings include:
 
 ## How AI Works | AI 如何工作
 
+AI 行为概览:  
+
 - AI 功能 **不会自动扫描或上传你的笔记**  
 - 仅在你 **主动触发 AI 操作** 时，输入的文本才会被发送给 AI 服务  
 - 若未输入文本，仅发送当前操作所需的最小上下文内容  
@@ -123,23 +124,23 @@ AI behavior summary:
 - API Key 仅保存在本地设备  
 - 所有 AI 请求均直接从你的设备发送至所选服务商  
 
+⚠️ 注意：AI 服务商的数据使用与隐私策略请以其官方说明为准。  
+
 Important notes:  
 
 - NoteWizard does not upload notes or AI-generated content to its own servers  
 - API keys are stored locally only  
 - All AI requests are sent directly from your device to the selected provider  
-
-⚠️ 注意：AI 服务商的数据使用与隐私策略请以其官方说明为准。  
-
+  
 ⚠️ Note: Data usage and privacy policies are governed by the selected AI provider.
 
 ---
 
 ## Enable / Disable AI | 启用与关闭
 
-- AI 功能可随时在 **首选项** 中启用或关闭  
-- 关闭后，NoteWizard 将不会发送任何 AI 请求  
-- 启用或关闭 AI 不会影响已有笔记内容  
+AI 功能可随时在 **首选项** 中启用或关闭。  
+
+关闭后，NoteWizard 将不会发送任何 AI 请求，启用或关闭 AI 不会影响已有笔记内容  
 
 AI features can be enabled or disabled at any time in Preferences.  
 
