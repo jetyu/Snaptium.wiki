@@ -6,10 +6,10 @@ Welcome to the official **NoteWizard** Wiki.
 NoteWizard 是一款专注于效率、安全与长期知识管理的桌面笔记应用，支持本地存储、快速搜索、结构化整理与数据备份，适合个人与专业用户使用。  
 NoteWizard is a desktop note-taking application focused on efficiency, security, and long-term knowledge management. It supports local storage, fast search, structured organization, and reliable backups.
 
-更新版本：1.2  
-最后更新：2026 年 1 月 26 日  
-Version: 1.2  
-Last Updated: January 26, 2026  
+更新版本：1.2.1  
+最后更新：2026 年 2 月 25 日  
+Version: 1.2.1  
+Last Updated: Feb. 25, 2026  
 
 ---
 
