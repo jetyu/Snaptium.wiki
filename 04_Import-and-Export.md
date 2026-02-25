@@ -137,9 +137,13 @@ In certain situations, encrypted notes may become inaccessible, such as:
 
 This method requires that you have **previously saved your Recovery Key**.
 
+#### 恢复前提
+- 已保存最新的恢复密钥
+- 已备份笔记路径内的数据
+
 #### 恢复步骤
 
-1. 以Windows系统为例，打开文件：  
+1. 以Windows系统为例，打开meta.json文件：  
    `C:\Users\<用户名>\Documents\NoteWizard\meta.json`
 
 2. 使用文本编辑器编辑该文件，新增字段：  
@@ -149,9 +153,13 @@ This method requires that you have **previously saved your Recovery Key**.
 
 应用将使用该 **临时恢复密钥** 尝试完成解密。 **重启后该字段会被删除。** 
 
+#### Prerequisites for Restoration
+- The latest recovery key has been saved
+- Data within the note path has been backed up
+
 #### Recovery Steps
 
-1. Taking Windows as an example, open the file:  
+1. Taking Windows as an example, open the meta.json file:  
 
    `C:\Users\<username>\Documents\NoteWizard\meta.json`
 
