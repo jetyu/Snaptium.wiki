@@ -1,19 +1,19 @@
 # **Terms of Service | 用户协议**
 
 
-更新版本：1.3  
-最后更新：2026 年 1 月 27 日  
+更新版本：1.4  
+最后更新：2026 年 3 月 4 日  
 
-Version: 1.3  
-Last Updated: January 27, 2026  
+Version: 1.4  
+Last Updated: March 4, 2026  
 
 ---
 
 ## **1. Acceptance of Terms | 接受协议**
 
-当您下载、安装、访问或使用本应用，即表示您已经阅读、理解并同意受本《用户协议》的全部条款约束。如果您不同意本协议的任何内容，请勿使用本应用。  
+当您下载、安装、访问或使用NoteWizard(以下称为本应用)，即表示您已经阅读、理解并同意受本《用户协议》的全部条款约束。如果您不同意本协议的任何内容，请勿使用本应用。  
 
-By downloading, installing, accessing, or using the Application, you confirm that you have read, understood, and agreed to be bound by these Terms of Service. If you do not agree to any part of these Terms, do not use the Application.
+By downloading, installing, accessing, or using the NoteWizard(called the Application), you confirm that you have read, understood, and agreed to be bound by these Terms of Service. If you do not agree to any part of these Terms, do not use the Application.
 
 ---
 
