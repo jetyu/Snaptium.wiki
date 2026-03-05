@@ -15,9 +15,11 @@
 - [Import & Export | 笔记导入与导出](B02_Import-and-Export)
 - [AI Configuration | AI 配置](B03_AI-Configuration)
 - [Emergency Recovery Mode | 紧急恢复模式](B04_Emergency-Recovery-Mode)  
-
 ---
 
-### Legal | 法律条款
+### User Privacy | 用户隐私
 - [Privacy Policy | 隐私政策](P01_Privacy-Policy)
-- [Terms of Service | 用户协议](P02_Terms-of-Service)
+---
+
+### User Terms | 用户协议
+- [Terms of Service | 服务条款](T02_Terms-of-Service)
