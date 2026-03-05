@@ -61,7 +61,7 @@ Taking **Windows** as an example, open the `meta.json` file located in the note 
 
 ### 2. 添加临时恢复密钥
 
-使用文本编辑器打开该文件，并新增以下字段：
+使用文本编辑器打开该文件，并新增以下字段： **tempRecoveryKey**  (注意大小写)
 
 
 "tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"
@@ -69,7 +69,7 @@ Taking **Windows** as an example, open the `meta.json` file located in the note 
 
 将 `XXXX-XXXX-XXXX-XXXX-XXXX` 替换为您保存的 **恢复密钥**。
 
-Edit the file using a text editor and add the following field:
+Edit the file using a text editor and add the following field:  **tempRecoveryKey**  (Case-sensitive)
 
 
 "tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"
