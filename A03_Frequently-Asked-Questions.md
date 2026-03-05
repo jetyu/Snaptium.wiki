@@ -24,7 +24,7 @@ You can view or change the storage location in **Preferences → General → Not
 ### Does NoteWizard upload my data to the cloud? | NoteWizard 是否会上传我的数据到云端？
 
 不会。  
-No.
+Never.
 
 NoteWizard 采用 **本地优先（Local-first）** 设计理念，所有笔记默认仅存储在本地设备上，不会自动上传或同步到任何云端服务。  
 NoteWizard follows a **local-first** design. All notes are stored locally by default and are not uploaded or synced to any cloud service.
@@ -134,12 +134,12 @@ Encrypted data is stored as ciphertext and cannot be read without the correct ke
 
 ### What if I can't decrypt my notes after reinstalling the system? | 如果重装系统后无法解密笔记怎么办？
 
-在 **你仍然保存了恢复密钥（Recovery Key）** 的前提下，可以使用 **临时紧急解密方法** 进行恢复。  
-If you still have your **Recovery Key**, you can use the **emergency decryption method** to recover your notes.
+在 **你仍然保存了恢复密钥（Recovery Key）** 的前提下，可以使用 **紧急恢复模式** 进行解密恢复。  
+If you still have your **Recovery Key**, you can use the **emergency receovery mode** to recover your notes.
 
 详细步骤请参考：  
 For detailed steps, see:  
-[Import & Export | 导入与导出](04_Import-and-Export)
+[Emergency Recovery Mode | 紧急恢复模式](B04_Emergency-Recovery-Mode)
 
 ---
 
