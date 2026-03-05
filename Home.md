@@ -67,7 +67,7 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 By downloading, installing, accessing, or using the Application, you agree that you have read, understood, and accepted these Terms of Service.
 If you do not agree to these terms, please do not use the Application.
 
-- [Terms of Service | 用户协议](P02_Terms-of-Service)
+- [Terms of Service | 用户协议](T01_Terms-of-Service)
 
 ---
 
