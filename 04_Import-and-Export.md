@@ -129,9 +129,9 @@ In certain situations, encrypted notes may become inaccessible, such as:
 
 - Operating system reinstallation  
 - Accidental deletion of local application data  
-- System cache or configuration cleanup  
+- System cache or configuration cleanup
 
-_Please Use Emergency Recovery Mode! _
+_Please Use Emergency Recovery Mode!_
 
 ---
 
