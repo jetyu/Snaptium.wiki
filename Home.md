@@ -22,6 +22,9 @@ If you are new to NoteWizard, start here:
   快速上手指南  
   Get productive in minutes
 
+- [Frequently Asked Questions | 常见问题](A03_Frequently-Asked-Questions)  
+  在使用过程中遇到问题  
+  Having issues or questions
 ---
 
 ## User Documentation | 用户文档
@@ -44,15 +47,6 @@ Learn how to use NoteWizard effectively:
 - [Emergency Recovery Mode | 紧急恢复模式](B04_Emergency-Recovery-Mode)  
   紧急恢复模式使用说明
   Emergency Recovery Mode Steps
----
-
-## FAQ | 常见问题
-
-在使用过程中遇到问题？请查看：  
-Having issues or questions?
-
-- [Frequently Asked Questions | 常见问题](C03_Frequently-Asked-Questions)
-
 ---
 
 ## Privacy Policy | 隐私政策
