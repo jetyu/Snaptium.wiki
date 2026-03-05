@@ -115,39 +115,44 @@ When local encryption is enabled:
 
 ---
 
-## Emergency Decryption | 紧急解密说明
+## Emergency Recovery Mode | 紧急恢复模式
 
-在以下情况下，可能会出现加密笔记无法解密或导出的问题：
+在以下情况下，可能会出现加密笔记无法解密或导出的问题： 
 
 - 重装操作系统  
 - 误删除本地应用数据目录  
 - 系统缓存或配置被清理  
 
-In certain situations, encrypted notes may become inaccessible, such as:
+_此时，请使用紧急恢复模式！_
+
+In certain situations, encrypted notes may become inaccessible, such as:  
 
 - Operating system reinstallation  
 - Accidental deletion of local application data  
-- System cache or configuration cleanup
+- System cache or configuration cleanup  
+
+_Please Use Emergency Recovery Mode! _
 
 ---
 
-### Temporary Emergency Recovery | 临时紧急解密方法
+### Emergency Recovery Mode Description | 紧急恢复模式说明  
 
-在 **已保存恢复密钥（Recovery Key）** 的前提下，可通过以下方式进行紧急恢复。
+在 **已保存恢复密钥（Recovery Key）** 的前提下，可通过以下方式进行紧急恢复。 
 
-This method requires that you have **previously saved your Recovery Key**.
+This method requires that you have **previously saved your Recovery Key**.  
 
-#### 恢复前提
-- 已保存最新的恢复密钥
-- 已备份笔记路径内的数据
+#### 恢复前提  
+- 已保存最新的恢复密钥  
+- 已备份笔记路径内的所有数据(NoteWizard文件夹)  
 
-#### 恢复步骤
-
+#### 恢复步骤  
+ 
 1. 以Windows系统为例，打开meta.json文件：  
    `C:\Users\<用户名>\Documents\NoteWizard\meta.json`
 
 2. 使用文本编辑器编辑该文件，新增字段：  
    `"tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"`
+   XXXX-XXXX-XXXX-XXXX-XXXX 替换为您保存的恢复密钥。 
 
 3. 保存文件并重启 NoteWizard  
 
@@ -155,7 +160,7 @@ This method requires that you have **previously saved your Recovery Key**.
 
 #### Prerequisites for Restoration
 - The latest recovery key has been saved
-- Data within the note path has been backed up
+- Data within the note path has been backed up(NoteWizard Folder)
 
 #### Recovery Steps
 
