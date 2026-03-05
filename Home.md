@@ -14,11 +14,11 @@ NoteWizard is a desktop note-taking application focused on efficiency, security,
 如果你是第一次使用 NoteWizard，建议从以下内容开始：  
 If you are new to NoteWizard, start here:
 
-- [Installation | 安装](01_Installation)  
+- [Installation | 安装](01-01_Installation)  
   安装与运行说明  
   How to install and run NoteWizard
 
-- [Quick Start | 快速上手](02_Quick-Start)  
+- [Quick Start | 快速上手](01-02_Quick-Start)  
   快速上手指南  
   Get productive in minutes
 
@@ -29,15 +29,15 @@ If you are new to NoteWizard, start here:
 了解 NoteWizard 的核心功能与使用方式：  
 Learn how to use NoteWizard effectively:
 
-- [User Guide | 用户指南](03_User-Guide)  
+- [User Guide | 用户指南](02-01_User-Guide)  
   用户使用总览  
   Overview of user features
 
-- [Import & Export | 导入与导出](04_Import-and-Export)  
+- [Import & Export | 导入与导出](02-02_Import-and-Export)  
   数据导入与导出  
   Importing and exporting notes
 
-- [AI Configuration | AI 配置](05_AI-Configuration)  
+- [AI Configuration | AI 配置](02-03_AI-Configuration)  
   AI 服务配置与使用说明  
   Configure and use AI services
 
@@ -48,7 +48,7 @@ Learn how to use NoteWizard effectively:
 在使用过程中遇到问题？请查看：  
 Having issues or questions?
 
-- [Frequently Asked Questions | 常见问题](06_Frequently-Asked-Questions)
+- [Frequently Asked Questions | 常见问题](03_Frequently-Asked-Questions)
 
 ---
 
@@ -59,7 +59,7 @@ Having issues or questions?
 This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our application.
 Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not use the application.
 
-- [Privacy Policy | 隐私政策](07_Privacy-Policy)
+- [Privacy Policy | 隐私政策](04_Privacy-Policy)
 
 ---
 
@@ -70,7 +70,7 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 By downloading, installing, accessing, or using the Application, you agree that you have read, understood, and accepted these Terms of Service.
 If you do not agree to these terms, please do not use the Application.
 
-- [Terms of Service | 用户协议](08_Terms-of-Service)
+- [Terms of Service | 用户协议](05_Terms-of-Service)
 
 ---
 
