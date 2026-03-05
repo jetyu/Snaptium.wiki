@@ -48,14 +48,13 @@ _Data can only be full decrypted if all of the above conditions are met._
 
 ### 1. 打开 `meta.json` 文件
 
-以 **Windows** 为例，打开笔记存储路径中的 `meta.json` 文件：
-C:\Users<username>\Documents\NoteWizard\meta.json
+以 **Windows** 为例，打开笔记存储路径(根据用户设定的保存路径，下列路径为默认路径，仅供参考)中的 `meta.json` 文件： 
 
+`C:\Users<username>\Documents\NoteWizard\meta.json`
 
-Taking **Windows** as an example, open the `meta.json` file located in the note storage path:
+Taking **Windows** as an example, open the `meta.json` file located in the note storage path(The following paths are default paths based on the user-defined save path and are for reference only):  
 
-
-C:\Users<username>\Documents\NoteWizard\meta.json
+`C:\Users<username>\Documents\NoteWizard\meta.json`
 
 
 ---
@@ -68,7 +67,7 @@ C:\Users<username>\Documents\NoteWizard\meta.json
 "tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"
 
 
-将 `XXXX-XXXX-XXXX-XXXX-XXXX` 替换为您保存的 **Recovery Key**。
+将 `XXXX-XXXX-XXXX-XXXX-XXXX` 替换为您保存的 **恢复密钥**。
 
 Edit the file using a text editor and add the following field:
 
@@ -85,7 +84,7 @@ Replace `XXXX-XXXX-XXXX-XXXX-XXXX` with your saved **Recovery Key**.
 保存文件后，**重启 NoteWizard**。
 
 应用将使用该 **Temporary Recovery Key** 尝试解密笔记。  
-该字段为 **一次性临时字段**，应用启动后会 **自动删除**。
+该字段为 **一次性临时字段**，应用启动后会 **自动删除** 该字段。
 
 Save the file and **restart NoteWizard**.
 
