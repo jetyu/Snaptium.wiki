@@ -59,7 +59,7 @@ Having issues or questions?
 This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our application.
 Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not use the application.
 
-- [Privacy Policy | 隐私政策](04_Privacy-Policy)
+- [Privacy Policy | 隐私政策](04-01_Privacy-Policy)
 
 ---
 
@@ -70,7 +70,7 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 By downloading, installing, accessing, or using the Application, you agree that you have read, understood, and accepted these Terms of Service.
 If you do not agree to these terms, please do not use the Application.
 
-- [Terms of Service | 用户协议](05_Terms-of-Service)
+- [Terms of Service | 用户协议](04-02_Terms-of-Service)
 
 ---
 
