@@ -147,12 +147,13 @@ This method requires that you have **previously saved your Recovery Key**.
 
 #### 恢复步骤  
  
-1. 以Windows系统为例，打开meta.json文件：  
+1. 以Windows系统为例，打开笔记存储路径，找到meta.json文件：  
    `C:\Users\<用户名>\Documents\NoteWizard\meta.json`
 
 2. 使用文本编辑器编辑该文件，新增字段：  
-   `"tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"`
-   XXXX-XXXX-XXXX-XXXX-XXXX 替换为您保存的恢复密钥。 
+   `"tempRecoveryKey": "XXXX-XXXX-XXXX-XXXX-XXXX"`  
+
+   `XXXX-XXXX-XXXX-XXXX-XXXX` 替换为您保存的恢复密钥。 
 
 3. 保存文件并重启 NoteWizard  
 
@@ -164,7 +165,7 @@ This method requires that you have **previously saved your Recovery Key**.
 
 #### Recovery Steps
 
-1. Taking Windows as an example, open the meta.json file:  
+1. Taking Windows as an example, open note storage path,and the meta.json file:  
 
    `C:\Users\<username>\Documents\NoteWizard\meta.json`
 
