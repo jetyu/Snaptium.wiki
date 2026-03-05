@@ -36,8 +36,8 @@ Learn how to use NoteWizard effectively:
   用户使用总览  
   Overview of user features
 
-- [Import & Export | 笔记导入与导出](B02_Import-and-Export)  
-  数据导入与导出  
+- [Notes Import & Export | 笔记数据导入与导出](B02_Notes-Import-and-Export)  
+  笔记数据导入与导出  
   Importing and exporting notes
 
 - [AI Configuration | AI 配置](B03_AI-Configuration)  
