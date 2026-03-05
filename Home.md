@@ -41,6 +41,9 @@ Learn how to use NoteWizard effectively:
   AI 服务配置与使用说明  
   Configure and use AI services
 
+- [Emergency Recovery Mode | 紧急恢复模式](B04_Emergency-Recovery-Mode)  
+  紧急恢复模式与一次性恢复
+  mergency Recovery Mode and One-Time Recovery
 ---
 
 ## FAQ | 常见问题
