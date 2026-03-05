@@ -33,7 +33,7 @@ Learn how to use NoteWizard effectively:
   用户使用总览  
   Overview of user features
 
-- [Import & Export | 导入与导出](B02_Import-and-Export)  
+- [Import & Export | 笔记导入与导出](B02_Import-and-Export)  
   数据导入与导出  
   Importing and exporting notes
 
