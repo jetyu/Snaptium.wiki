@@ -22,4 +22,4 @@
 ---
 
 ### User Terms | 用户协议
-- [Terms of Service | 服务条款](T02_Terms-of-Service)
+- [Terms of Service | 服务条款](T01_Terms-of-Service)
