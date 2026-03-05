@@ -18,11 +18,6 @@
 
 ---
 
-### FAQ | 常见问题
-- [FAQ | 常见问题](C01_Frequently-Asked-Questions)
-
----
-
 ### Legal | 法律条款
-- [Privacy Policy | 隐私政策](D01_Privacy-Policy)
-- [Terms of Service | 用户协议](D02_Terms-of-Service)
+- [Privacy Policy | 隐私政策](P01_Privacy-Policy)
+- [Terms of Service | 用户协议](P02_Terms-of-Service)
