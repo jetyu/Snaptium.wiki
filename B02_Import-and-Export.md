@@ -125,11 +125,15 @@ Ideal for **full backup or device migration**.
 - 导出加密数据 **必须提供正确的恢复密钥（Recovery Key）**
 - 未授权或缺少密钥时，无法导出或访问加密内容
 
+如果因 **系统重装、配置丢失或数据异常** 导致无法解密笔记，可使用 **紧急恢复模式**： 
+
+🔗 [紧急恢复模式](https://github.com/jetyu/NoteWizard/wiki/B04_Emergency-Recovery-Mode) 
+
 When **local encryption** is enabled:
 
 - Exporting encrypted notes **requires the correct Recovery Key**
 - Encrypted content cannot be exported or accessed without proper credentials
 
-如果因 **系统重装、配置丢失或数据异常** 导致无法解密笔记，可使用 **紧急恢复模式**：
+If your notes cannot be decrypted due to ** system reinstallation, configuration loss **, you can use **Emergency Recovery Mode**.  
 
 🔗 [Emergency Recovery Mode](https://github.com/jetyu/NoteWizard/wiki/B04_Emergency-Recovery-Mode)
