@@ -7,7 +7,7 @@
 ### Getting Started | 快速开始
 - [Installation | 安装](A01_Installation)
 - [Quick Start | 快速上手](A02_Quick-Start)
-- [FAQ | 常见问题](C01_Frequently-Asked-Questions)
+- [Frequently Asked Questions | 常见问题](C01_Frequently-Asked-Questions)
 ---
 
 ### User Documentation | 用户文档
