@@ -30,9 +30,17 @@ This recovery method requires that you have **previously saved your Recovery Key
 
 - 已保存 **最新的恢复密钥**  
 - 已备份笔记存储路径中的 **所有数据（NoteWizard 文件夹）**
+- 笔记内容显示为 **加密后的内容**  (例如：ENCRYPTED:V1XXXXXXXXXXXXXXXXXX)
+- 加密后的内容 **未被再次进行加密**  
+
+_同时满足以上条件，才可被完整解密_
 
 - The **latest Recovery Key** has been saved  
 - All data within the **NoteWizard folder** has been backed up
+- Notes are displayed as **encrypted content* (Sampel: ENCRYPTED:V1XXXXXXXXXXXXXXXXXX)  
+- The encrypted content was **not re-encrypted**.
+
+_Data can only be full decrypted if all of the above conditions are met._ 
 
 ---
 
