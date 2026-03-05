@@ -49,7 +49,7 @@ Learn how to use NoteWizard effectively:
   Emergency Recovery Mode Steps
 ---
 
-## Privacy Policy | 隐私政策
+## User Privacy | 用户隐私
 
 本隐私政策说明了当您使用我们的应用程序时，我们如何收集、使用、披露和保护您的信息。
 请仔细阅读本隐私政策。如果您不同意我们的政策和做法，请不要使用我们的应用程序。  
@@ -60,7 +60,7 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 
 ---
 
-## Terms of Service | 用户协议
+## Terms of Service | 服务条款
 
 当您下载、安装、访问或使用本应用时，即表示您已阅读、理解并同意受本《用户协议》的约束。
 如果您不同意本协议的任何条款，请立即停止使用本应用。  
