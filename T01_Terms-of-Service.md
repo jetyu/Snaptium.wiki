@@ -1,136 +1,172 @@
-# **Terms of Service | 服务条款**
+# Terms of Service / 服务条款
 
-
-更新版本：1.4  
-最后更新：2026 年 3 月 4 日  
-
-Version: 1.4  
-Last Updated: March 4, 2026  
+Last updated: 2026-03-06  
+最后更新：2026-03-06
 
 ---
 
-## **1. Acceptance of Terms | 接受协议**
+## 1. Acceptance of Terms / 条款接受
 
-当您下载、安装、访问或使用 NoteWizard (以下称为本应用)，即表示您已经阅读、理解并同意受本《用户协议》的全部条款约束。如果您不同意本协议的任何内容，请勿使用本应用。  
+By installing, using, or distributing **NoteWizard**, you agree to comply with these Terms of Service.
 
-By downloading, installing, accessing, or using the NoteWizard App(called the Application), you confirm that you have read, understood, and agreed to be bound by these Terms of Service. If you do not agree to any part of these Terms, do not use the Application.
+通过安装、使用或分发 **NoteWizard** 软件，即表示您同意遵守本服务条款。
 
----
+If you do not agree with these terms, please do not use the software.
 
-## **2. Eligibility | 使用资格**
-
-您确认并保证您具备签署并履行本协议的法律能力；若您未达到您所在司法辖区的法定成年年龄，您已获得父母或法定监护人的同意。  
-
-You represent and warrant that you have the legal capacity to enter into this agreement, and if you are under the legal age of majority in your jurisdiction, you have obtained consent from a parent or legal guardian.
+如果您不同意本条款，请不要使用本软件。
 
 ---
 
-## **3. Description of the Service | 服务说明**
+## 2. Open Source License / 开源许可
 
-NoteWizard 是一款本地优先的笔记与写作工具，提供本地笔记创建、编辑、搜索、导出等功能，并可通过第三方服务启用 AI 写作辅助。本应用默认不提供云端存储，也不会收集或上传您的内容。  
+NoteWizard is distributed under the **MIT License**.
 
-NoteWizard is a local-first note-taking and writing application. It includes features such as local note creation, editing, search, export, and optional AI-assisted writing via third-party services. The Application does not provide cloud-based storage by default and does not collect or upload your content.
+NoteWizard 以 **MIT License** 开源协议发布。
 
----
+The MIT License governs the use, modification, and redistribution of the software source code.
 
-## **4. User Responsibilities | 用户责任**
+MIT License 规定了软件源代码的使用、修改与再分发方式。
 
-您同意遵守所有适用法律，不得利用本应用从事违法、侵权或滥用行为。您不得对本应用进行逆向工程、篡改或滥用。您应妥善保管本地数据和第三方 API 密钥，并自行承担相关责任。  
+For the full license text, see the LICENSE file included with the project.
 
-You agree to comply with all applicable laws and not use the Application for unlawful, infringing, or abusive purposes. You will not reverse engineer, tamper with, or misuse the Application. You are solely responsible for safeguarding your local data and third-party API keys.
-
----
-
-## **5. Data Ownership | 数据所有权**
-
-您对通过本应用创建的所有笔记、内容和数据拥有完整所有权。本应用不主张对您的内容拥有任何权利。除非您明确启用第三方服务，否则您的数据不会离开您的设备。  
-
-You retain full ownership of all notes, content, and data you create using the Application. The Application does not claim any rights over your content. Your data remains on your device unless you explicitly enable third-party services.
+完整许可证内容请参阅项目中的 LICENSE 文件。
 
 ---
 
-## **6. Third-Party Services | 第三方服务**
+## 3. Software Usage / 软件使用
 
-本应用集成第三方服务。所有数据交互均直接从您的设备发送至您配置的服务商。我们不对该类服务的可用性、准确性或安全性负责。您与第三方之间的任何纠纷由您自行承担。  
+You are free to use, modify, and distribute NoteWizard in accordance with the MIT License.
 
-The Application may integrate with third-party services. All data exchanged is transmitted directly from your device to the provider you configure. We are not responsible for the availability, accuracy, or security of such services. Disputes with third parties are your sole responsibility.
+您可以根据 MIT License 的规定自由使用、修改和分发 NoteWizard。
 
-如您启用 AI 写作辅助功能，我们不会存储、转发或分析任何相关数据。您应自行承担所有风险，包括数据泄露、内容错误、服务中断或政策变更等。  
+However, you must comply with all applicable laws and regulations when using the software.
 
-If you enable AI-assisted writing, we do not store, relay, or analyze any related data. You assume all risks, including data leakage, content errors, service interruptions, or policy changes.
+但在使用本软件时，您必须遵守所有适用的法律法规。
 
----
+You are responsible for how you use the software and any data processed by it.
 
-## **7. Intellectual Property & Open Source License | 知识产权与开源许可**
-
-本应用整体（包括名称、界面、图标和文档）受知识产权法律保护。您获得非排他性、可撤销的使用权。未经许可，不得将本应用作为闭源商业产品重新分发。  
-
-The Application as a whole (including its name, UI, icons, and documentation) is protected by intellectual property laws. You are granted a non-exclusive, revocable right to use it. Redistribution as a closed-source commercial product is prohibited without permission.
-
-本应用源代码遵循 MIT 协议开源发布。本协议不限制或替代该协议授予的任何权利。  
-
-The source code is released under the MIT License. Nothing in these Terms limits or replaces the rights granted under that license.
+您对软件的使用方式以及通过软件处理的数据负全部责任。
 
 ---
 
-## **8. Updates and Modifications | 更新与修改**
+## 4. Local-First Data Policy / 本地优先数据政策
 
-我们可能随时更新本应用或本协议。重大变更将通过更新“最后更新”日期提示。您在变更后继续使用本应用，即视为接受更新内容。  
+NoteWizard is designed as a **local-first application**.
 
-We may update the Application or these Terms at any time. Significant changes will be reflected in the “Last Updated” date. Continued use after changes constitutes acceptance.
+NoteWizard 被设计为 **本地优先（Local-First）应用**。
 
----
+All notes, configuration files, and encryption keys are stored **locally on the user's device** by default.
 
-## **9. Termination | 协议终止**
+默认情况下，所有笔记、配置文件和加密密钥均 **存储在用户本地设备上**。
 
-我们可因任何原因（包括违反本协议）随时暂停或终止您对本应用的访问。您可通过卸载本应用终止协议。以下条款在协议终止后仍然有效：第 5、6、7、9、10、11、12 条。  
+The project does **not provide any cloud storage or data synchronization services**.
 
-We may suspend or terminate your access at any time for any reason, including violation of these Terms. You may terminate by uninstalling the Application. The following sections will survive termination: 5, 6, 7, 9, 10, 11, 12.
+本项目 **不提供任何云存储或数据同步服务**。
 
----
+The developers of NoteWizard **do not collect, store, or access user data**.
 
-## **10. Disclaimer and Limitation of Liability | 免责声明与责任限制**
+NoteWizard 的开发者 **不会收集、存储或访问用户数据**。
 
-本应用按“现状”（AS IS）提供，不附带任何形式的明示或暗示保证，包括但不限于适销性、特定用途适用性、无错误或不中断运行的保证。  
+Users are fully responsible for:
 
-The Application is provided “AS IS” without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or error-free or uninterrupted operation.
+用户需要自行负责：
 
-在适用法律允许的最大范围内，开发者不对因使用或无法使用本应用而引起的任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于：  
+- backing up their data / 数据备份  
+- protecting encryption keys / 保护加密密钥  
+- securing their device and storage environment / 保护设备与存储环境安全  
 
-- 数据丢失或损坏  
-- 第三方服务故障或内容错误  
-- 设备故障、操作失误或安全漏洞  
-- 服务中断或功能不可用  
-- 经济损失、收入损失、商业中断、预期利益损失或其他财务损害  
+Loss of data due to device failure, system reinstallation, configuration loss, or user actions is the user's responsibility.
 
-To the fullest extent permitted by applicable law, the developers shall not be liable for any direct, indirect, incidental, special, punitive, or consequential damages arising out of or in connection with your use of or inability to use the Application, including but not limited to:
-
-- Loss or corruption of data  
-- Failures or inaccuracies in third-party services  
-- Device malfunction, user error, or security breaches  
-- Service interruptions or feature unavailability  
-- Financial loss, loss of income, business interruption, loss of anticipated profits, or other monetary damages
-
-即使我们已被告知可能发生此类损害，亦不构成责任承担。所有使用风险由您自行承担。  
-
-Even if we have been advised of the possibility of such damages, we shall not be held liable. You assume all risks associated with your use of the Application.
+因设备故障、系统重装、配置丢失或用户操作导致的数据丢失，由用户自行承担责任。
 
 ---
 
-## **11. Governing Law and Dispute Resolution | 适用法律与争议解决**
+## 5. Encryption Notice / 加密说明
 
-本协议适用您所在司法辖区的法律，除非适用法律另有规定。如有争议，双方应先协商解决；协商不成的，提交至开发者所在地有管辖权的法院，除非法律另有要求。  
+NoteWizard may provide optional encryption features to protect user notes.
 
-These Terms are governed by the laws of your jurisdiction unless otherwise required. Disputes shall first be resolved amicably. If unresolved, they shall be submitted to the competent court in the developer’s jurisdiction unless otherwise required by law.
+NoteWizard 可能提供可选的加密功能用于保护用户笔记。
+
+Encryption keys and passwords are controlled solely by the user.
+
+加密密钥和密码完全由用户自行管理。
+
+If a user loses their encryption key or password, encrypted data **may not be recoverable**.
+
+如果用户丢失加密密钥或密码，加密数据 **可能无法恢复**。
+
+The developers cannot access or recover encrypted user data.
+
+开发者无法访问或恢复用户的加密数据。
 
 ---
 
-## **12. Miscellaneous | 附则**
+## 6. Trademark / 商标
 
-本协议构成您与开发者之间的完整协议。如任何条款被认定为不可执行，其余条款仍保持有效。  
+**NoteWizard** and its related logos, names, and branding are trademarks of the NoteWizard project.
 
-These Terms constitute the entire agreement between you and the developers. If any provision is found unenforceable, the remainder remains in effect.
+**NoteWizard** 及其相关名称、标识和品牌属于 NoteWizard 项目商标。
 
-本协议提供多种语言版本。如中英文版本存在不一致，以中文版本为准，除非适用法律另有规定。  
+Permission is **not granted** to use the NoteWizard name, logo, or branding in ways that may cause confusion about the origin of software or services.
 
-These Terms provided in multiple languages. In the event of inconsistency, the Chinese version shall prevail unless otherwise required by law.
+未经许可，不得使用 NoteWizard 名称、标识或品牌进行可能导致软件来源混淆的行为。
+
+If you distribute modified versions of the software, you must clearly indicate that your version is **not the official NoteWizard release**.
+
+如果您分发修改版本的软件，必须明确说明该版本 **不是官方 NoteWizard 发布版本**。
+
+---
+
+## 7. Disclaimer of Warranty / 免责声明
+
+The software is provided **"as is"**, without warranty of any kind.
+
+本软件按 **“现状”** 提供，不附带任何形式的保证。
+
+This includes but is not limited to warranties of:
+
+包括但不限于以下保证：
+
+- merchantability / 适销性  
+- fitness for a particular purpose / 特定用途适用性  
+- non-infringement / 不侵权保证  
+
+---
+
+## 8. Limitation of Liability / 责任限制
+
+In no event shall the authors or copyright holders be liable for any claim, damages, or other liability.
+
+在任何情况下，作者或版权持有人均不对任何索赔、损害或其他责任负责。
+
+This includes damages arising from:
+
+包括但不限于以下情况造成的损害：
+
+- data loss / 数据丢失  
+- system failure / 系统故障  
+- software misuse / 软件误用  
+
+---
+
+## 9. Changes to These Terms / 条款修改
+
+The project maintainers may update these Terms of Service when necessary.
+
+项目维护者可在必要时更新本服务条款。
+
+The latest version will always be published in the project's repository.
+
+最新版本将始终发布在项目仓库中。
+
+Continued use of the software constitutes acceptance of the updated terms.
+
+继续使用软件即表示您接受更新后的条款。
+
+---
+
+## 10. Contact / 联系方式
+
+For questions regarding these Terms of Service, please open an issue in the project repository.
+
+如果您对本服务条款有任何疑问，请在项目仓库中提交 Issue。
