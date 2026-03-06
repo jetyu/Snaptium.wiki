@@ -1,172 +1,211 @@
-# Terms of Service / 服务条款
+# Terms of Service | 服务条款
 
-Last updated: 2026-03-06  
-最后更新：2026-03-06
+更新日期：2026-03-06  
+Last Updated: 2026-03-06  
 
----
-
-## 1. Acceptance of Terms / 条款接受
-
-By installing, using, or distributing **NoteWizard**, you agree to comply with these Terms of Service.
-
-通过安装、使用或分发 **NoteWizard** 软件，即表示您同意遵守本服务条款。
-
-If you do not agree with these terms, please do not use the software.
-
-如果您不同意本条款，请不要使用本软件。
+本服务条款提供中英文版本，如两种语言版本存在不一致之处，以中文版本为准。  
+These Terms of Service are provided in both Chinese and English. In the event of any inconsistency, the Chinese version shall prevail.
 
 ---
 
-## 2. Open Source License / 开源许可
+# 1. 条款接受 | Acceptance of Terms
 
-NoteWizard is distributed under the **MIT License**.
+通过安装、使用或分发 NoteWizard 软件，即表示您同意遵守本服务条款。  
+By installing, using, or distributing the NoteWizard software, you agree to comply with these Terms of Service.
 
-NoteWizard 以 **MIT License** 开源协议发布。
+如果您不同意本条款，请不要使用本软件。  
+If you do not agree to these Terms, please do not use the software.
 
+---
+
+# 2. 开源许可 | Open Source License
+
+NoteWizard 以 MIT License 开源协议发布。  
+NoteWizard is released under the MIT License.
+
+MIT License 规定了软件源代码的使用、修改和再分发方式。  
 The MIT License governs the use, modification, and redistribution of the software source code.
 
-MIT License 规定了软件源代码的使用、修改与再分发方式。
-
-For the full license text, see the LICENSE file included with the project.
-
-完整许可证内容请参阅项目中的 LICENSE 文件。
+完整许可证内容请参阅项目中的 LICENSE 文件。  
+Please refer to the LICENSE file in the repository for the complete license text.
 
 ---
 
-## 3. Software Usage / 软件使用
+# 3. 软件使用 | Software Usage
 
-You are free to use, modify, and distribute NoteWizard in accordance with the MIT License.
+用户可以根据 MIT License 的规定自由使用、修改和分发 NoteWizard。  
+Users may use, modify, and distribute NoteWizard in accordance with the MIT License.
 
-您可以根据 MIT License 的规定自由使用、修改和分发 NoteWizard。
+用户在使用本软件时必须遵守所有适用法律法规。  
+Users must comply with all applicable laws and regulations when using the software.
 
-However, you must comply with all applicable laws and regulations when using the software.
-
-但在使用本软件时，您必须遵守所有适用的法律法规。
-
-You are responsible for how you use the software and any data processed by it.
-
-您对软件的使用方式以及通过软件处理的数据负全部责任。
+用户对其使用软件的方式以及通过软件处理的数据承担全部责任。  
+Users are solely responsible for how they use the software and for any data processed through it.
 
 ---
 
-## 4. Local-First Data Policy / 本地优先数据政策
+# 4. 本地优先数据政策 | Local-First Data Policy
 
-NoteWizard is designed as a **local-first application**.
+NoteWizard 被设计为本地优先（Local-First）的应用程序。  
+NoteWizard is designed as a local-first application.
 
-NoteWizard 被设计为 **本地优先（Local-First）应用**。
+默认情况下，所有笔记数据均存储在用户设备本地。  
+By default, all notes are stored locally on the user's device.
 
-All notes, configuration files, and encryption keys are stored **locally on the user's device** by default.
+默认情况下，所有配置文件和加密密钥均存储在用户设备本地。  
+Configuration files and encryption keys are also stored locally on the user's device.
 
-默认情况下，所有笔记、配置文件和加密密钥均 **存储在用户本地设备上**。
+本项目不提供云存储或在线同步服务。  
+The project does not provide cloud storage or online synchronization services.
 
-The project does **not provide any cloud storage or data synchronization services**.
+本项目不会主动收集、上传或访问用户数据。  
+The project does not collect, upload, or access user data.
 
-本项目 **不提供任何云存储或数据同步服务**。
+用户需要自行负责数据备份、密钥管理以及设备安全。  
+Users are responsible for backing up their data, managing encryption keys, and maintaining device security.
 
-The developers of NoteWizard **do not collect, store, or access user data**.
-
-NoteWizard 的开发者 **不会收集、存储或访问用户数据**。
-
-Users are fully responsible for:
-
-用户需要自行负责：
-
-- backing up their data / 数据备份  
-- protecting encryption keys / 保护加密密钥  
-- securing their device and storage environment / 保护设备与存储环境安全  
-
-Loss of data due to device failure, system reinstallation, configuration loss, or user actions is the user's responsibility.
-
-因设备故障、系统重装、配置丢失或用户操作导致的数据丢失，由用户自行承担责任。
+因设备故障、系统重装或用户操作导致的数据丢失由用户自行承担责任。  
+Data loss caused by device failure, system reinstallation, or user actions is the user's responsibility.
 
 ---
 
-## 5. Encryption Notice / 加密说明
+# 5. 加密说明 | Encryption Notice
 
+NoteWizard 可能提供可选的加密功能用于保护用户笔记。  
 NoteWizard may provide optional encryption features to protect user notes.
 
-NoteWizard 可能提供可选的加密功能用于保护用户笔记。
+加密密钥和密码完全由用户自行管理。  
+Encryption keys and passwords are fully controlled by the user.
 
-Encryption keys and passwords are controlled solely by the user.
+如果用户丢失加密密钥或密码，加密数据可能无法恢复。  
+If the encryption key or password is lost, encrypted data may not be recoverable.
 
-加密密钥和密码完全由用户自行管理。
-
-If a user loses their encryption key or password, encrypted data **may not be recoverable**.
-
-如果用户丢失加密密钥或密码，加密数据 **可能无法恢复**。
-
-The developers cannot access or recover encrypted user data.
-
-开发者无法访问或恢复用户的加密数据。
+开发者无法访问或恢复用户的加密数据。  
+Developers cannot access or recover encrypted user data.
 
 ---
 
-## 6. Trademark / 商标
+# 6. 商标 | Trademark
 
-**NoteWizard** and its related logos, names, and branding are trademarks of the NoteWizard project.
+NoteWizard 名称、标识及相关品牌属于 NoteWizard 项目。  
+The name NoteWizard, its logos, and related branding belong to the NoteWizard project.
 
-**NoteWizard** 及其相关名称、标识和品牌属于 NoteWizard 项目商标。
+未经许可，不得使用 NoteWizard 名称或品牌进行可能导致软件来源混淆的行为。  
+The NoteWizard name or branding may not be used in ways that could cause confusion about the origin of the software without permission.
 
-Permission is **not granted** to use the NoteWizard name, logo, or branding in ways that may cause confusion about the origin of software or services.
-
-未经许可，不得使用 NoteWizard 名称、标识或品牌进行可能导致软件来源混淆的行为。
-
-If you distribute modified versions of the software, you must clearly indicate that your version is **not the official NoteWizard release**.
-
-如果您分发修改版本的软件，必须明确说明该版本 **不是官方 NoteWizard 发布版本**。
+如果分发修改版本的软件，必须明确说明该版本不是官方 NoteWizard 发布版本。  
+If modified versions are distributed, they must clearly state that they are not official NoteWizard releases.
 
 ---
 
-## 7. Disclaimer of Warranty / 免责声明
+# 7. 无官方关联声明 | No Affiliation Clause
 
-The software is provided **"as is"**, without warranty of any kind.
+任何第三方项目、分发版本或服务不得声称与 NoteWizard 官方项目存在合作或官方关系。  
+Third-party projects, distributions, or services may not claim affiliation with the official NoteWizard project.
 
-本软件按 **“现状”** 提供，不附带任何形式的保证。
-
-This includes but is not limited to warranties of:
-
-包括但不限于以下保证：
-
-- merchantability / 适销性  
-- fitness for a particular purpose / 特定用途适用性  
-- non-infringement / 不侵权保证  
+未经许可，不得使用 NoteWizard 名称或品牌暗示官方支持或官方发布。  
+The NoteWizard name or branding may not be used to imply official endorsement without permission.
 
 ---
 
-## 8. Limitation of Liability / 责任限制
+# 8. 第三方分发 | Distribution Clause
 
-In no event shall the authors or copyright holders be liable for any claim, damages, or other liability.
+第三方可以根据 MIT License 分发 NoteWizard 的原始版本或修改版本。  
+Third parties may distribute original or modified versions of NoteWizard under the MIT License.
 
-在任何情况下，作者或版权持有人均不对任何索赔、损害或其他责任负责。
+在分发软件时必须保留原始许可证声明。  
+Distributors must retain the original license notice.
 
-This includes damages arising from:
+如果软件被修改，必须明确说明修改内容。  
+Any modifications must be clearly documented.
 
-包括但不限于以下情况造成的损害：
-
-- data loss / 数据丢失  
-- system failure / 系统故障  
-- software misuse / 软件误用  
-
----
-
-## 9. Changes to These Terms / 条款修改
-
-The project maintainers may update these Terms of Service when necessary.
-
-项目维护者可在必要时更新本服务条款。
-
-The latest version will always be published in the project's repository.
-
-最新版本将始终发布在项目仓库中。
-
-Continued use of the software constitutes acceptance of the updated terms.
-
-继续使用软件即表示您接受更新后的条款。
+分发者不得误导用户认为该版本是官方版本。  
+Distributors must not mislead users into believing the version is an official release.
 
 ---
 
-## 10. Contact / 联系方式
+# 9. 免责声明 | Disclaimer
 
-For questions regarding these Terms of Service, please open an issue in the project repository.
+本软件按“现状（AS IS）”提供。  
+The software is provided “AS IS”.
 
-如果您对本服务条款有任何疑问，请在项目仓库中提交 Issue。
+本软件不提供任何形式的明示或暗示保证。  
+No express or implied warranties are provided.
+
+---
+
+# 10. 责任限制 | Limitation of Liability
+
+在适用法律允许的最大范围内，作者或版权持有人不对任何损害承担责任。  
+To the maximum extent permitted by law, the authors or copyright holders are not liable for any damages.
+
+这些损害包括但不限于数据丢失、系统故障或软件误用造成的损失。  
+Such damages include but are not limited to data loss, system failures, or misuse of the software.
+
+---
+
+# 11. 法律管辖 | Jurisdiction
+
+本条款受适用法律管辖。  
+These Terms are governed by applicable law.
+
+如发生争议，双方应首先尝试通过友好协商解决。  
+In the event of a dispute, the parties should first attempt to resolve it through good-faith negotiation.
+
+如协商无法解决，应由具有管辖权的司法机构处理。  
+If negotiation fails, the dispute shall be resolved by a competent court.
+
+---
+
+# 12. 条款修改 | Changes to These Terms
+
+项目维护者可以在必要时更新本服务条款。  
+Project maintainers may update these Terms of Service when necessary.
+
+最新版本将始终发布在项目仓库中。  
+The latest version will always be published in the project repository.
+
+继续使用软件即表示您接受更新后的条款。  
+Continued use of the software constitutes acceptance of the updated Terms.
+
+---
+
+# 13. 安全免责声明 | Security Disclaimer
+
+本软件可能包含未知漏洞或安全风险。  
+This software may contain unknown vulnerabilities or security risks.
+
+开发者不保证软件在任何环境下都完全安全或无漏洞。  
+The developers do not guarantee that the software is secure or free of vulnerabilities in all environments.
+
+用户应自行采取合理的安全措施，包括系统更新、访问控制和数据备份。  
+Users should take reasonable security precautions, including system updates, access controls, and data backups.
+
+开发者不对因安全漏洞、攻击行为或数据泄露导致的损失承担责任。  
+The developers are not responsible for damages caused by security vulnerabilities, attacks, or data breaches.  
+
+---
+
+# 14. 贡献许可 | Contribution License
+
+向本项目提交代码、文档或其他内容的贡献者，即表示同意其贡献内容可在项目开源许可下发布。  
+By submitting code, documentation, or other content to the project, contributors agree that their contributions may be distributed under the project's open-source license.
+
+贡献者保证其提交内容不侵犯任何第三方的知识产权。  
+Contributors represent that their submissions do not infringe any third-party intellectual property rights.
+
+项目维护者有权修改、合并或删除提交的贡献。  
+Project maintainers reserve the right to modify, merge, or remove submitted contributions.
+
+---
+ 
+# 15. 出口管制合规 | Export Compliance
+
+用户同意遵守适用的出口管制法律和法规。  
+Users agree to comply with applicable export control laws and regulations.
+
+在法律限制的地区或情况下，用户不得使用或再分发本软件。  
+Users may not use or redistribute the software in jurisdictions where such use is restricted by law.
+
+用户有责任确保其使用行为符合相关法律要求。  
+Users are responsible for ensuring their use of the software complies with applicable laws.
