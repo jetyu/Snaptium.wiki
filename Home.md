@@ -1,4 +1,9 @@
-## Wiki Introduction | Wiki介绍
+## Snaptium Docs && Wiki | 文档介绍
+https://snaptium.com/docs
+
+---
+
+## NoteWizard Wiki Introduction | Wiki介绍
 
 欢迎来到 **NoteWizard** 官方 Wiki。  
 Welcome to the official **NoteWizard** Wiki.
